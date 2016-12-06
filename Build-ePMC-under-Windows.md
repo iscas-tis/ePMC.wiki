@@ -1,7 +1,4 @@
-[TOC]
-
-# Build ePMC under Microsoft Windows
-Supported OS Versions:
+## Supported OS Versions
 
 - Windows 10 64-bits
 - Windows 7 64-bits
@@ -79,14 +76,14 @@ Here we just show how to package the most commonly-used one, named `standard`:
 
 Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial]() to learn how to use this model checker :)
 
-# Alternative Solutions
+## Alternative Solutions
 
 As delian-based linux distributions are supported, you can also make up a similar bash environment under Windows, basically the known approaches are:
 
-## Cygwin
+### Cygwin
 TBD.
 
-## Ubuntu on Windows
+### Ubuntu on Windows
 
 If you're using Windows 10 with the anniversary update. You can simply open cmd and type
 
