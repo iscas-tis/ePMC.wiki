@@ -13,7 +13,8 @@
 
 - **document for algorithm and automata group** (by Li Yi and Li Yong)
 
-- **document for the tool** (first restructure and then documentation for the core part, next week)what we need to do
+- **document for the tool** (first restructure and then documentation for the core part, next week)
+
 ---
 
 ## Things we have done:
