@@ -1,11 +1,5 @@
 ## Things we need to do next:
-- **implement the renaming for plugins** (by Moritz)
-
-
 - **move sexpression to constraintsolver-isat3** (by Moritz)
-- tomorrow 11:00 working on the issues: Li Yi and Li Yong will discuss with Moritz and Andrea (specially some issues on Windows compiling)
-
-- **a text format for dependency plugins**  (by Andrea, Li Yi will generate a dynamic graph representation on the website once the text is given)
 
 - **come up with a hello word example** (by Li Yong and Li Yi, simple reachability probability computation example for both explicit and dd engines)
 
@@ -20,10 +14,6 @@
 - **document for algorithm and automata group** (by Li Yi and Li Yong)
 
 - **document for the tool** (first restructure and then documentation for the core part, next week)what we need to do
----
-
-
-what has been finished
 ---
 
 ## Things we have done:
@@ -46,5 +36,5 @@ what has been finished
   - internal plugins
 - **provided a short description for each plugin**
 - **drawn a dependency graph for plugins**
-
+- **a text format for dependency plugins and generate dynamic graph**
 
