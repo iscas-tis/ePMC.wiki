@@ -1,15 +1,6 @@
 ## Things we need to do next:
 - **implement the renaming for plugins** (by Moritz)
-  -  automaton-schewe to automaton-determinisation
-  -  krentinsky to automaton-generalize-rabin
-  -  expression-standard to expression-basic
-  -  sexpression be moved into plugin constraintsolver-isat3
-  -  prism to prism-format
-  -  value-standard to value-basic
-  -  lumpingdd to lumper-dd
-  -  gmp to wrapper-gmp
-  -  mpfr to wrapper-mpfr
-  -  rddl to rddl-format
+
 
 - **move sexpression to constraintsolver-isat3** (by Moritz)
 - tomorrow 11:00 working on the issues: Li Yi and Li Yong will discuss with Moritz and Andrea (specially some issues on Windows compiling)
@@ -38,7 +29,21 @@ what has been finished
 ## Things we have done:
 
 - **renamed the plugins**
-- **categorized all plugins**
+  -  automaton-schewe to automaton-determinisation
+  -  krentinsky to automaton-generalized-rabin
+  -  expression-standard to expression-basic
+  -  sexpression be moved into plugin constraintsolver-isat3
+  -  prism to prism-format
+  -  value-standard to value-basic
+  -  lumpingdd to lumper-dd
+  -  gmp to wrapper-gmp
+  -  mpfr to wrapper-mpfr
+  -  rddl to rddl-format
+- **categorized all plugins** 
+  - stable pugins
+  - plugins under construction
+  - experimental plugins
+  - internal plugins
 - **provided a short description for each plugin**
 - **drawn a dependency graph for plugins**
 
