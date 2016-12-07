@@ -11,8 +11,6 @@
 
 - **guide to build the library which can be used on platforms like Linux, Mac OS and Windows** (by Li Yi)
 
-- **document for algorithm and automata group** (by Li Yi and Li Yong)
-
 - **document for the tool** (first restructure and then documentation for the core part, next week)
 
 ---
