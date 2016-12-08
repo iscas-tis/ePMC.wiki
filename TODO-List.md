@@ -7,7 +7,7 @@
 
 - **guide to create a plugin in ePMC** (by Andrea and Li Yong, copy one to make changes accordingly, MANIFEST.mf, pom.xml, .project)
 
-- **choose a license for ePMC (non commercial？ To be discussed)** (by the group members)
+- **choose a license for ePMC** (by the group members)
 
 - **guide to build the library which can be used on platforms like Linux, Mac OS and Windows** (by Li Yi)
 
