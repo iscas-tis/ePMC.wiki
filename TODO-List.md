@@ -35,6 +35,6 @@
   - internal plugins
 - **provided a short description for each plugin**
 - **drawn a dependency graph for plugins**
-- **a text format for dependency plugins and generate dynamic graph**
+- **provided a text format for dependency plugins and generated the corresponding dynamic graph**
 - **come up with a hello word example** (simple reachability probability computation example for both explicit and dd engines)
 
