@@ -1,4 +1,4 @@
-## Things we need to do next:
+## What we need to do next:
 - **move sexpression to constraintsolver-isat3** (by Moritz)
 
 - **come up with a hello word example** (by Li Yong and Li Yi, simple reachability probability computation example for both explicit and dd engines)
@@ -15,7 +15,7 @@
 
 ---
 
-## Things we have done:
+## What we have done:
 
 - **renamed the plugins**
   -  automaton-schewe to automaton-determinisation
