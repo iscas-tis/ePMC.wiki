@@ -24,7 +24,7 @@ module main
 endmodule
 ```
 
-A Knuth-Yao dice program
+## A Knuth-Yao dice program
 
 
 ```
