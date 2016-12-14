@@ -25,7 +25,7 @@ endmodule
 ```
 
 ## A Knuth-Yao dice program
-
+This program is from PRISM website.
 
 ```
 dtmc
