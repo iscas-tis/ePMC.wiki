@@ -6,3 +6,7 @@ Overview
 - Tutorials
 - Publications
 - Getting Involved
+
+<script>
+  alert(window.top.location);
+</script>
