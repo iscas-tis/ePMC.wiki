@@ -25,7 +25,7 @@ endmodule
 ```
 
 ## A Knuth-Yao dice program
-This program is from PRISM website.
+This program is from PRISM website. This simple probabilistic algorithm due to Knuth and Yao [KY76]. for emulating a 6-sided die with a fair coin. The idea of the algorithm is as follows. Starting from step 0 (i.e. the circle labelled 0), at every step a coin is tossed and there is 50% chance of taking each of the two possible choices. The algorithm terminates when you reach one of the values for the die on the right-hand side
 
 ```
 dtmc
