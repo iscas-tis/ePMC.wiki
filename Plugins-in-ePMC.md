@@ -13,21 +13,15 @@ In the following, we introduce the plugins in different categories.
 ## Stable plugins
 
 1. Algorithm group
-    - **algorithm**.
-
- The algorithm plugin provides classical algorithms which are often used in model checking procedures. The algorithms are
-
-      1. *FoxGlynn* which computes Poisson probabilities for CTMCs. The implementation follows the   paper<sup> [url](https://pms.cs.ru.nl/iris-diglib/src/getContent.php?id=2011-Jansen-UnderstandingFoxGlynn)</sup> by David N. Jansen.
-
-      2. *Tarjan* which is a well-known SCC decomposition algorithm by Robert Tarjan<sup> [url](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm)</sup>. It can only be used for explicit data structure.
-
-      3. *Bloem* and *Chatterjee* algorithms compute the SCCs using BDDs. They were proposed by Roderick Bloem et al. and Krishnendu Chatterjee et al., respectively.
+    - **algorithm**. This plugin provides classical algorithms which are often used in model checking procedures. The algorithms currently provided are:
+        * *FoxGlynn* which computes Poisson probabilities for CTMCs. The implementation follows the paper<sup>[url](https://pms.cs.ru.nl/iris-diglib/src/getContent.php?id=2011-Jansen-UnderstandingFoxGlynn)</sup> by David N. Jansen.
+        * *Tarjan* which is a well-known SCC decomposition algorithm by Robert Tarjan<sup>[url](https://en.wikipedia.org/wiki/Tarjan%27s_strongly_connected_components_algorithm)</sup>. It can only be used for explicit data structure.
+        * *Bloem* and *Chatterjee* algorithms compute the SCCs using BDDs. They were proposed by Roderick Bloem et al. and Krishnendu Chatterjee et al., respectively.
 
 2. Automata group  
     - **automata**. This plugin provides an uniform interface for automata such as Buechi and Rabin automata.
     - **automata-determinisation**. This plugin provides the algorithms proposed by Sven Schewe to determinize nondeterministic Buechi automata to deterministic Rabin automata and deterministic Parity automata.
-    - **automata-generalize-rabin**. This plugin provides the algorithms to transform an LTL formula to a generalized deterministic Rabin automaton. This is a reimplementation
-   of Rabinizer 3<sup> [url](https://www7.in.tum.de/~kretinsk/rabinizer3.html)</sup>..
+    - **automata-generalize-rabin**. This plugin provides the algorithms to transform an LTL formula to a generalized deterministic Rabin automaton. This is a reimplementation of Rabinizer 3<sup>[url](https://www7.in.tum.de/~kretinsk/rabinizer3.html)</sup>.
 
 3. Command group
     - **command-check**. This plugin calls the model checker to do the model checking task.
@@ -43,20 +37,24 @@ In the following, we introduce the plugins in different categories.
     - **constraintsolver-lp-solve**. This plugin implements the constraintsolver interface and calls the tool lpsolve<sup>[url](https://sourceforge.net/projects/lpsolve/)</sup> to find a feasible solution. The tool only allows linear constraints.
     - **constraintsolver-smt-lib**. This plugin implements the constraintsolver interface and calls an external solver which takes as input an SMT-LIB format file. The constraints can be linear and non-linear. However, it requires to specify the location of the corresponding tool executable via command line.
 
+    Note that, if **constraintsolver** is used, then at least one of the concrete implementations has to be included as well.
+
 5. BDD group
     - **dd**. This plugin provides an uniform interface to use a Binary Decision Diagrams (BDDs) library.
     - **dd-beedeedee**. This plugin implements the dd interface by using the Java library
-   BeeDeeDee<sup> [url](https://github.com/JuliaSoft/BeeDeeDee)</sup>, which is a library for multithreaded binary decision diagrams.
+   BeeDeeDee<sup>[url](https://github.com/JuliaSoft/BeeDeeDee)</sup>, which is a library for multithreaded binary decision diagrams.
     - **dd-buddy**. This plugin implements the dd interface by using the C library
-   BuDDy<sup> [url](https://sourceforge.net/projects/buddy/)</sup>, which is a small and an efficient BDD library.
+   BuDDy<sup>[url](https://sourceforge.net/projects/buddy/)</sup>, which is a small and an efficient BDD library.
     - **dd-cacdd**. This plugin implements the dd interface by using the C++ library
-   CacBDD<sup> [url](http://kailesu.net/CacBDD/)</sup>, which implements a dynamic cache management algorithm.
+   CacBDD<sup>[url](http://kailesu.net/CacBDD/)</sup>, which implements a dynamic cache management algorithm.
     - **dd-cudd**. This plugin implements the dd interface by using the C library
-   CUDD<sup> [url](http://vlsi.colorado.edu/~fabio/)</sup>. CUDD is the most well-known BDD library, which is the default BDD library in PRISM model checker.
+   CUDD<sup>[url](http://vlsi.colorado.edu/~fabio/)</sup>. CUDD is the most well-known BDD library, which is the default BDD library in PRISM model checker.
     - **dd-cudd-mtbdd**. This plugin implements the dd interface by using the multi-terminal binary decision diagrams (MTBDDs) in CUDD.
     - **dd-jdd**. This plugin implements the dd interface by using the library JDD<sup>[url](https://bitbucket.org/vahidi/jdd/wiki/Home)</sup>, which is a Java implementation of binary decision diagrams inspired by BuDDy.
     - **dd-sylvan**. This plugin implements the dd interface by using the library Sylvan<sup>[url](https://github.com/utwente-fmt/sylvan)</sup>, which is a parallel (multi-core) BDD library written in C.
     - **dd-sylvan-mtbdd**. This plugin implements the dd interface by using the multi-terminal binary decision diagrams (MTBDDs) in Sylvan.
+
+    Note that, if **dd** is used, then at least one of the concrete implementations has to be included as well.
 
 6. Expression group
     - **expression-basic** (used to be expression-standard). This plugin is designed to provide an uniform interface as well as the corresponding data structures to handle formulas such as PCTL and PLTL.
@@ -72,6 +70,8 @@ In the following, we introduce the plugins in different categories.
     - **graphsolver**. This plugin provides an uniform interface to solve linear programming problems on a graph.
     - **graphsolver-iterative**. This plugin implements the graphsolver interface to solve the given linear programming problem by value iteration. It provides *Jacobi* method and *Gauss-Seidel* method to do the iteration.
     - **graphsolver-lp**. This plugin implements the graphsolver interface to solve the given linear programming problem by tool lpsolve.
+
+    Note that, if **graphsolver** is used, then at least one of the concrete implementations has to be included as well.
 
 10. Jani format group
     - **jani-exporter**. This plugin allows you to export the models and properties in JANI format.
