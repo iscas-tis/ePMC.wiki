@@ -2,8 +2,8 @@
 
 To obtain our model checkers, you can either
 
-- Build it yourself following our guide [How-to-Build]()
-- Download our [pre-built packages]()
+- Build it yourself following our [**guide**](./Build-ePMC-under-Debian-based-Linux-Distributions)
+- Download our [**pre-built packages**]()
 
 ## A Simple Example
 
