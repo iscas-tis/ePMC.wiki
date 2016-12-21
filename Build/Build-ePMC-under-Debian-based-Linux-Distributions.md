@@ -59,8 +59,14 @@ We can simply use apt to install maven:
     cd plugins
     ./build.sh
 
-## Building Model Checker based on Presets
-TBD.
+## Package an ALL-IN-ONE jar file
 
-## FAQ
-TBD.
+Now let's jump to `<epmc>/distributions'. There's several pre-defined distribution. In each distribution folder, you'll find a `build.sh`, describing which plugins are included in this distribution. A detailed list of distributions can be found [here]().
+
+Here we just show how to package the most commonly-used one, named `standard`:
+
+    cd standard
+    sh build.sh
+    java -jar iscasmc-standard.jar help
+
+Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial]() to learn how to use this model checker :)
