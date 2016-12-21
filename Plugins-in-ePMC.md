@@ -1,16 +1,4 @@
-Basically, there are four kinds of plugins in ePMC:
-
-- **Stable plugins** which are ready to release,
-
-- **Experimental plugins** which still need more tests,
-
-- **Plugins under construction** which are under development,
-
-- **Internal plugins** which are only visible by our group members.
-
-In the following, we introduce the plugins in different categories.
-
-## Stable plugins
+In the following, we introduce the plugins in the tool.
 
 1. Algorithm group
     - **algorithm**. This plugin provides classical algorithms which are often used in model checking procedures. The algorithms currently provided are:
@@ -98,45 +86,3 @@ In the following, we introduce the plugins in different categories.
 
 14. Value group
     - **value-basic** (used to be value-standard). This plugin contains an unifom interface to use all kinds of variables occurred in ePMC.
-
-## Experimental Plugins
-1. Interval MDP
-    - **imdp**.  This plugin implements a parser as well as a lumping algorithm for interval Markov decision processes.
-2. Parametric Models
-    - **param**.  This plugin implements a parser for parametric Markov models. It also provides the interfaces to handle rational functions.
-3. Parametric Markov chains
-    - **param-ltl-unambiguous**. This plugin implements a synthesis algorithm for parametric Markov chains against PLTL formula by obtaining an unambiguous Buechi automaton from the given LTL formula.
-
-## Plugins under construction
-1. BDD group
-    - **dd-meddly**. This plugin intends to implement the dd interface by using the MEDDLY, which stands for Multi-terminal and Edge-valued Decision Diagram LibrarY.
-
-2. Arbitrary precision number group
-
-   Following libraries are used for arbitrary-precision model checking.
-    - **wrapper-gmp** (used to be gmp). This plugin intends to provide a wrapper to use GMP<sup>[url](https://gmplib.org/)</sup>, which is a library for arbitrary precision arithmetic, operating on signed integers, rational numbers, and floating-point numbers.
-   - **wrapper-mpfr** (used to be mpfr). This plugin intends to provide a wrapper to use MPFR<sup>[url](http://www.mpfr.org/)</sup>, which is a C library for multiple-precision floating-point computations with correct rounding.
-
-3. IC3 group
-    - **ic3**. This plugin intends to do probabilistic model checking by using IC3 algorithm to over approximate the state space.
-
-4. Predicate transformation
-    - **predtransform**. This plugin intends to do probabilistic model checking by using predicate abstraction to over approximate the state space.
-
-5. Property solver
-    - **propertysolver-ltl-fg**. This plugin intends to do probabilistic model checking against LTL formula with only F and G modalities by the fairness model checking algorithm.
-    - **propertysolver-uct**. This plugin intends to do probabilistic model checking by learning algorithm UCT, which is basically a Monte-Carlo tree search algorithm.
-
-6. RDDL format
-    - **rddl-format** (used to be rddl). This plugin provides a parser as well as the data structures for RDDL format.
-
-
-## Internal plugins
-1. Quantum Markov chains
-    - **qmc**. This plugin implements a model checking algorithm for quantum Markov chains.
-2. Special quantum Markov chains
-    - **specialise-qmc**. This plugin implements a adapted model checking algorithm for quantum Markov chains.
-3. Stochastic Markov games
-    - **specialise-smg**. This plugin implements an algorithm for stochastic Markov games.
-4. Timed automata
-    - **timedautomata**. This plugin provides various automata augmented with time, such as probabilistic timed automata, stochastic timed automata and timed automata.
