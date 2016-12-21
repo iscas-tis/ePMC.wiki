@@ -81,6 +81,7 @@ In the following, we introduce the plugins in the tool.
     - **propertysolver-operator**. This plugin provides a way to handle all operators occurred in the given formula.
     - **propertysolver-pctl**. This plugin implements the PCTL model checking algorithm over probabilistic systems.
     - **propertysolver-propositional**. This plugin provides a way to identify all states which satisfy the given propositional formula.
+    - **propertysolver-reachability**. This plugin implements an example model checking algorithm to handle the reachability formula P=? [F a] over Markov chains. One will have a rough idea to implement new model checking algorithms from this example.
     - **propertysolver-reward**. This plugin implements a model checking algorithm to
    handle the probabilistic systems with rewards.
 
