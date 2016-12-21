@@ -3,6 +3,6 @@ Overview
 
 - [**Getting Started**](./Getting-Started)
 - [**Documentations**](./Documentations)
-- [**Tutorials**](./Tutorial-Basic)
+- [**Tutorials**](./Tutorials)
 - [**Publications**](./Publications)
 - [**Getting Involved**](#)
