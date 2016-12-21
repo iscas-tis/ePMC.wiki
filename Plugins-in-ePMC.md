@@ -77,11 +77,13 @@ In the following, we introduce the plugins in different categories.
     - **jani-exporter**. This plugin allows you to export the models and properties in JANI format.
     - **jani-interaction**. This plugin implements the communication architecture between the client and the server using JANI format.
     - **jani-model**. This plugin provides a parser to transform an input JANI model to a graph or an MTBDD. It is also able to parse the input JANI formula.
-
-11. Prism format group
+11. Lumping algorithms
+    - **lumper-explicit-signature**. This plugin implements a signature based lumping algorithm for probabilistic systems.
+    - **lumper-dd** (used to be lumping-dd). This plugin implements a lumping algorithm for probabilistic systems by using MTBDDs.
+12. Prism format group
     - **prism-format** (used to be prism). This plugin provides a parser to transform a given PRISM model description to an explicit graph or an MTBDD. It also provides a parser for the input formula.
 
-12. Property solvers group
+13. Property solvers group
   In order to build a model checker, one has to implement the interface propertysolver. The property solvers contained in ePMC are listed as follows.
     - **propertysolver-coalition**. This plugin provides a solution to solve a probabilistic Parity game against linear temporal properties.
     - **propertysolver-filter**. This plugin provides a way to handle the *filter* operation in the given PRISM formula.
@@ -94,7 +96,7 @@ In the following, we introduce the plugins in different categories.
     - **propertysolver-reward**. This plugin implements a model checking algorithm to
    handle the probabilistic systems with rewards.
 
-13. Value group
+14. Value group
     - **value-basic** (used to be value-standard). This plugin contains an unifom interface to use all kinds of variables occurred in ePMC.
 
 ## Experimental Plugins
@@ -102,10 +104,7 @@ In the following, we introduce the plugins in different categories.
     - **imdp**.  This plugin implements a parser as well as a lumping algorithm for interval Markov decision processes.
 2. Parametric Models
     - **param**.  This plugin implements a parser for parametric Markov models. It also provides the interfaces to handle rational functions.
-3. Lumping algorithms
-    - **lumper-explicit-signature**. This plugin implements a signature based lumping algorithm for probabilistic systems.
-    - **lumper-dd** (used to be lumping-dd). This plugin implements a lumping algorithm for probabilistic systems by using MTBDDs.
-4. Parametric Markov chains
+3. Parametric Markov chains
     - **param-ltl-unambiguous**. This plugin implements a synthesis algorithm for parametric Markov chains against PLTL formula by obtaining an unambiguous Buechi automaton from the given LTL formula.
 
 ## Plugins under construction
