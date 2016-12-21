@@ -2,7 +2,7 @@ Overview
 ===
 
 - [**Getting Started**](./Getting-Started)
-- [**Documentations**](./User-Manual)
+- [**Documentations**](./Docs-List)
 - [**Tutorials**](./Tutorial-Basic)
 - [**Publications**](./Publications)
 - [**Getting Involved**](#)
