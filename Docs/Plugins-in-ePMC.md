@@ -9,28 +9,15 @@ In the following, we introduce the plugins in the tool.
 2. Automata group  
     - **automata**. This plugin provides an uniform interface for automata such as Buechi and Rabin automata.
     - **automata-determinisation**. This plugin provides the algorithms proposed by Sven Schewe to determinize nondeterministic Buechi automata to deterministic Rabin automata and deterministic Parity automata.
-    - **automata-generalize-rabin**. This plugin provides the algorithms to transform an LTL formula to a generalized deterministic Rabin automaton. This is a reimplementation of Rabinizer 3<sup>[url](https://www7.in.tum.de/~kretinsk/rabinizer3.html)</sup>.
 
 3. Command group
     - **command-check**. This plugin calls the model checker to do the model checking task.
-    - **command-explore**. This plugin explores the state space of input probabilistic models.
-    - **command-expression2automaton**. This plugin calls an external tool, say SPOT<sup>[url](https://spot.lrde.epita.fr/)</sup>, to transform an LTL formula to an automaton.
     - **command-help**. This plugin prints out the usage messages.
     - **command-lump**. This plugin takes as input a probabilistic model and outputs a new model which is bisimilar to the original model.
     - **command-server**. This plugin serves as a server to handle the model checking request.
 
-4. Constraint solver group
-    - **constraintsolver**. This plugin provides an uniform interface to use a constraint solver.
-    - **constraintsolver-isat3**. This plugin implements the constraintsolver interface and calls the external solver iSAT3<sup>[url](https://projects.informatik.uni-freiburg.de/projects/isat3/)</sup> to find a feasible solution. The constraints can be linear and non-linear. However, it requires to specify the location of the corresponding tool executable via command line.
-    - **constraintsolver-lp-solve**. This plugin implements the constraintsolver interface and calls the tool lpsolve<sup>[url](https://sourceforge.net/projects/lpsolve/)</sup> to find a feasible solution. The tool only allows linear constraints.
-    - **constraintsolver-smt-lib**. This plugin implements the constraintsolver interface and calls an external solver which takes as input an SMT-LIB format file. The constraints can be linear and non-linear. However, it requires to specify the location of the corresponding tool executable via command line.
-
-    Note that, if **constraintsolver** is used, then at least one of the concrete implementations has to be included as well.
-
-5. BDD group
+4. BDD group
     - **dd**. This plugin provides an uniform interface to use a Binary Decision Diagrams (BDDs) library.
-    - **dd-beedeedee**. This plugin implements the dd interface by using the Java library
-   BeeDeeDee<sup>[url](https://github.com/JuliaSoft/BeeDeeDee)</sup>, which is a library for multithreaded binary decision diagrams.
     - **dd-buddy**. This plugin implements the dd interface by using the C library
    BuDDy<sup>[url](https://sourceforge.net/projects/buddy/)</sup>, which is a small and an efficient BDD library.
     - **dd-cacdd**. This plugin implements the dd interface by using the C++ library
@@ -40,44 +27,35 @@ In the following, we introduce the plugins in the tool.
     - **dd-cudd-mtbdd**. This plugin implements the dd interface by using the multi-terminal binary decision diagrams (MTBDDs) in CUDD.
     - **dd-jdd**. This plugin implements the dd interface by using the library JDD<sup>[url](https://bitbucket.org/vahidi/jdd/wiki/Home)</sup>, which is a Java implementation of binary decision diagrams inspired by BuDDy.
     - **dd-sylvan**. This plugin implements the dd interface by using the library Sylvan<sup>[url](https://github.com/utwente-fmt/sylvan)</sup>, which is a parallel (multi-core) BDD library written in C.
-    - **dd-sylvan-mtbdd**. This plugin implements the dd interface by using the multi-terminal binary decision diagrams (MTBDDs) in Sylvan.
 
     Note that, if **dd** is used, then at least one of the concrete implementations has to be included as well.
 
-6. Expression group
+5. Expression group
     - **expression-basic** (used to be expression-standard). This plugin is designed to provide an uniform interface as well as the corresponding data structures to handle formulas such as PCTL and PLTL.
 
-7. Expression format in isat3
-    - **sexpression**.(should be moved to isat3). This plugin provides a parser as well as the data structure for S-expression<sup>[url](https://en.wikipedia.org/wiki/S-expression)</sup>.
-      Currently it is only used to parse the input file for iSAT3 solver.
-
-8. Graph group
+6. Graph group
     - **graph**.  This plugin provides an uniform interface as well as the data structures to store various models as a graph. The model can be a Markov chain, a Markov decision process, an automaton and any models which could be interpreted as a labeled graph. It also provides the interfaces to access the properties in the nodes or the properties on the edges. For instance, you can collect all atomic propositions which hold in a state via evaluating the properties of that state node.
 
-9. Graph solver group
+7. Graph solver group
     - **graphsolver**. This plugin provides an uniform interface to solve linear programming problems on a graph.
     - **graphsolver-iterative**. This plugin implements the graphsolver interface to solve the given linear programming problem by value iteration. It provides *Jacobi* method and *Gauss-Seidel* method to do the iteration.
-    - **graphsolver-lp**. This plugin implements the graphsolver interface to solve the given linear programming problem by tool lpsolve.
-
     Note that, if **graphsolver** is used, then at least one of the concrete implementations has to be included as well.
 
-10. Jani format group
+8. Jani format group
     - **jani-exporter**. This plugin allows you to export the models and properties in JANI format.
     - **jani-interaction**. This plugin implements the communication architecture between the client and the server using JANI format.
     - **jani-model**. This plugin provides a parser to transform an input JANI model to a graph or an MTBDD. It is also able to parse the input JANI formula.
-11. Lumping algorithms
+9. Lumping algorithms
     - **lumper-explicit-signature**. This plugin implements a signature based lumping algorithm for probabilistic systems.
     - **lumper-dd** (used to be lumping-dd). This plugin implements a lumping algorithm for probabilistic systems by using MTBDDs.
-12. Prism format group
+10. Prism format group
     - **prism-format** (used to be prism). This plugin provides a parser to transform a given PRISM model description to an explicit graph or an MTBDD. It also provides a parser for the input formula.
 
-13. Property solvers group
+11. Property solvers group
   In order to build a model checker, one has to implement the interface propertysolver. The property solvers contained in ePMC are listed as follows.
     - **propertysolver-coalition**. This plugin provides a solution to solve a probabilistic Parity game against linear temporal properties.
     - **propertysolver-filter**. This plugin provides a way to handle the *filter* operation in the given PRISM formula.
-    - **propertysolver-ltl-fairness**. This plugin implements an efficient method to handle fairness properties specified in LTL formuas which contain only F and G modalities.
     - **propertysolver-ltl-lazy**. This plugin implements an efficient method to model check the LTL over the probabilistic systems which is published at CONCUR 2015<sup>[url](http://drops.dagstuhl.de/opus/volltexte/2015/5391/)</sup>.
-    - **propertysolver-multiobjective**. This plugin implements a multi-objective model checking algorithm for probabilistic systems.
     - **propertysolver-operator**. This plugin provides a way to handle all operators occurred in the given formula.
     - **propertysolver-pctl**. This plugin implements the PCTL model checking algorithm over probabilistic systems.
     - **propertysolver-propositional**. This plugin provides a way to identify all states which satisfy the given propositional formula.
@@ -85,5 +63,5 @@ In the following, we introduce the plugins in the tool.
     - **propertysolver-reward**. This plugin implements a model checking algorithm to
    handle the probabilistic systems with rewards.
 
-14. Value group
+12. Value group
     - **value-basic** (used to be value-standard). This plugin contains an unifom interface to use all kinds of variables occurred in ePMC.
