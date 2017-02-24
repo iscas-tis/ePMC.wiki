@@ -7,9 +7,9 @@ If you have tested this guide under any other versions, please don't hesitate to
 
 ## Installing Dependencies
 
-### Version Control
+### Version Control (optional)
 
-Currently the project is still stored in a subversion repo. This should be rewrite when it's moved to GitHub or bitbucket.
+You can either download our packaged source code from Github, or clone the repo using `git`. The later command is included in [Git for Windows](https://git-for-windows.github.io/).
 
 ### Java Developers' Kit
 
