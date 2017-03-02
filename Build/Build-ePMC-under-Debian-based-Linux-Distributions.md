@@ -3,19 +3,19 @@
 This tutorial has been tested on the following distributions:
 
 - Ubuntu 16.04 LTS, 64-bits
-- Ubuntu 14.04 LTS, 64-bits (todo)
+- Ubuntu 14.04 LTS, 64-bits
 
 ## Obtaining our Source Code
 
-You need *git* or *subversion* to fetch our code from github (private svn repo currently).
+You can either download the packaged source code (.zip) from the GitHub website, or simply clone the repository to local file system by
 
-    sudo apt-get install subversion
+    git clone https://github.com/ePMC-team/ePMC.git
 
-And check out the source code to anywhere you like,
+**NOTE**: `git` is preinstalled in most popular Linux distribution. Otherwise, you need to install it manually. For example, in Debian-based distributions, use
 
-    svn co http://124.16.137.63/svn/iscasmc/tool/ iscasmc
+    sudo apt-get install git
 
-Where the later `iscasmc` can be replaced by any folder name you prefer. As this tool contains a lot of plugins, you may need to wait for a few minutes.
+to install `git`.
 
 ## Installing Dependencies
 
@@ -34,7 +34,7 @@ You need to set this jdk as the default one, by
     sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/oracle-jdk8/bin/java 1
     sudo update-alternatives --config java
 
-and choose oracle jdk in the list.
+and choose oracle jdk in the list. `update-alternatives` is **strongly** recommended to set Oracle JDK as the default provider of `java`. Because in some cases where users simply create a soft link of `java` to `/usr/bin`, `apt-get` doesn't know that java is already installed. And as a result, OpenJDK is wrongly installed and you may find errors when running ePMC.
 
 Besides, you still have to set up the environment variables manually in `.bashrc`.
 
@@ -49,24 +49,13 @@ We can simply use apt to install maven:
 
     sudo apt-get install maven
 
-## Build the Core Engine
+## Build ePMC distributions
+We have several pre-defined distributions in ePMC. Refer to [distributions]() to check the difference between them.
 
-    cd iscasmc
-    mvn package
+    ./build.sh <distribution-identifier>
 
-## Building Plugins
+If you are new to our tool, you may want to build the standard distribution simply by
 
-    cd plugins
     ./build.sh
-
-## Package an ALL-IN-ONE jar file
-
-Now let's jump to `<epmc>/distributions'. There's several pre-defined distribution. In each distribution folder, you'll find a `build.sh`, describing which plugins are included in this distribution. A detailed list of distributions can be found [here]().
-
-Here we just show how to package the most commonly-used one, named `standard`:
-
-    cd standard
-    sh build.sh
-    java -jar iscasmc-standard.jar help
 
 Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial]() to learn how to use this model checker :)
