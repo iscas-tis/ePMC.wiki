@@ -7,8 +7,8 @@ In the following, we introduce the plugins in the tool.
         * *Bloem* and *Chatterjee* algorithms compute the SCCs using BDDs. They were proposed by Roderick Bloem et al. and Krishnendu Chatterjee et al., respectively.
 
 2. Automata group  
-    - **automata**. This plugin provides an uniform interface for automata such as Buechi and Rabin automata.
-    - **automata-determinisation**. This plugin provides the algorithms proposed by Sven Schewe to determinize nondeterministic Buechi automata to deterministic Rabin automata and deterministic Parity automata.
+    - **automata**. This plugin provides an uniform interface for automata such as Büchi and Rabin automata.
+    - **automata-determinisation**. This plugin provides the algorithms proposed by Sven Schewe to determinize nondeterministic Büchi automata to deterministic Rabin automata and deterministic Parity automata.
 
 3. Command group
     - **command-check**. This plugin calls the model checker to do the model checking task.
