@@ -10,6 +10,7 @@ ePMC supports several Markov models including:
 * Continuous Time Markov Chains (CTMCs)
 
 In addition, it can also be used to analyse 2.5-player games.
+All input models can in the PRISM format and JANI format.
 
 ePMC includes support for logics including:
 * PCTL
