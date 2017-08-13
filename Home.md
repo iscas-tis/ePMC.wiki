@@ -4,4 +4,15 @@ ePMC is a successor of the model checker IscasMC which only focuses on PLTL mode
 
 ePMC achieves its flexibility by an infrastructure that consists of a minimal core part and multiple plugins that is very convenient to develop a new model checker based on the core parts of ePMC.
 
-ePMC includes support for PCTL, PLTL, and their extension to PCTL*. In addition, it can also be used to analyse 2.5-player games. ePMC is mainly developed in Java, but accesses a few libraries written in C/C++ to increase performance or to access well established legacy code. Its graphical user interface (GUI) is a single static webpage hosted in a JavaFX webview control. The GUI communicates with the backend, where core functions (like model checking) and high-privilege operations (like file I/O) are realised.
+ePMC supports several Markov models including:
+* Discrete Time Markov Chains (DTMCs)
+* Markov Decision Processes (MDPs)
+* Continuous Time Markov Chains (CTMCs)
+In addition, it can also be used to analyse 2.5-player games.
+
+ePMC includes support for logics including:
+* PCTL
+* PLTL
+* PCTL*.
+
+ePMC is mainly developed in Java, but accesses a few libraries written in C/C++ to increase performance or to access well established legacy code. Its graphical user interface (GUI) is a single static webpage hosted in a JavaFX webview control. The GUI communicates with the backend, where core functions (like model checking) and high-privilege operations (like file I/O) are realised.
