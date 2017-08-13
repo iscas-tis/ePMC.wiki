@@ -8,6 +8,7 @@ ePMC supports several Markov models including:
 * Discrete Time Markov Chains (DTMCs)
 * Markov Decision Processes (MDPs)
 * Continuous Time Markov Chains (CTMCs)
+
 In addition, it can also be used to analyse 2.5-player games.
 
 ePMC includes support for logics including:
