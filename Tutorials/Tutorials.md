@@ -2,7 +2,7 @@
 
 ## Adding a new plugin in EPMC
 
-## How Plugin System Works
+# How Plugin System Works
 A plugin should consist of following components:
  - a resource directory under src/main where you can put your messages resources,
  - a message class (optional) in which you can load your messages from the resource files,
