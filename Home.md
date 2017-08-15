@@ -6,7 +6,7 @@ Compared to IscasMC, EPMC supports a richer set of probabilistic models includin
 * Discrete Time Markov Chains (DTMCs)
 * Markov Decision Processes (MDPs)
 * Continuous Time Markov Chains (CTMCs)
-* Stochastic parity games (SMGs)
+* Stochastic Multi-player games (SMGs)
 
 All input models can be in the [PRISM](http://www.prismmodelchecker.org/manual/ThePRISMLanguage/Introduction) format and [JANI](http://www.jani-spec.org/) format.
 
