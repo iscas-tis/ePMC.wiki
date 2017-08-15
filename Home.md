@@ -10,7 +10,7 @@ Compared to IscasMC, ePMC supports a richer set of probabilistic models includin
 
 All input models can be in the [PRISM](http://www.prismmodelchecker.org/manual/ThePRISMLanguage/Introduction) format and [JANI](http://www.jani-spec.org/) format.
 
-ePMC implemented supports for
+EPMC implemented the supports for
 * PCTL
 * PLTL
 * PCTL*
