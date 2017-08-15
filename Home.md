@@ -1,16 +1,16 @@
 ### ePMC - (An Extendible Probabilistic Model Checker, previously known as IscasMC)
 
-EPMC is a successor of the model checker IscasMC which only focuses on PLTL model checking over MDP.
+EPMC is a successor of the model checker [IscasMC](http://iscasmc.ios.ac.cn/) which only focuses on PLTL model checking over MDP.
 
 Compared to IscasMC, ePMC supports a richer set of probabilistic models including
 * Discrete Time Markov Chains (DTMCs)
 * Markov Decision Processes (MDPs)
 * Continuous Time Markov Chains (CTMCs)
+* Stochastic parity games (SMGs)
 
-In addition, it can also be used to analyse 2.5-player games.
-All input models can in the PRISM format and JANI format.
+All input models can be in the [PRISM](http://www.prismmodelchecker.org/manual/ThePRISMLanguage/Introduction) format and [JANI](http://www.jani-spec.org/) format.
 
-ePMC includes support for logics including:
+ePMC implemented supports for
 * PCTL
 * PLTL
 * PCTL*.
