@@ -18,7 +18,7 @@ ePMC implemented supports for
 * Transient Properties (in progress)
 * Expected Rewards (in progress)
 
-The main characteristics of EPMC are the high modularity of the tool, the possibility to extend EPMC with plugins to add new functionalities, and its availability on multiple platforms. EPMC achieves its flexibility by an infrastructure that consists of a minimal core part and multiple plugins that is very convenient to develop a new model checker based on the core parts of EPMC.
+The main characteristics of EPMC are the *high modularity* of the tool, the *possibility to extend EPMC with plugins* to add new functionalities, and its availability on multiple platforms. EPMC achieves its flexibility by an infrastructure that consists of a minimal core part and multiple plugins that is very convenient to develop a new model checker based on the core parts of EPMC.
 
 
 
