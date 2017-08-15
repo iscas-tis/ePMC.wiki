@@ -2,7 +2,7 @@
 
 EPMC is a successor of the model checker [IscasMC](http://iscasmc.ios.ac.cn/) which only focuses on PLTL model checking over MDP.
 
-Compared to IscasMC, ePMC supports a richer set of probabilistic models including
+Compared to IscasMC, EPMC supports a richer set of probabilistic models including
 * Discrete Time Markov Chains (DTMCs)
 * Markov Decision Processes (MDPs)
 * Continuous Time Markov Chains (CTMCs)
