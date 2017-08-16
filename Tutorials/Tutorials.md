@@ -266,9 +266,9 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
     	required.add(CommonProperties.WEIGHT);
     	return required;
     }
+}
 ```
 
     
 
 
-}
