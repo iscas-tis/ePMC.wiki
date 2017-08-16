@@ -49,7 +49,7 @@ Don't forget to add paths of both MinGW and MSYS binaries to `$PATH`. In my case
 
 ## Get the Source Code
 
-You can either download the source code from Github manually, or jump into CMD, and
+You can either download the source code from Github manually, or jump into `cmd` or whatever terminal tools you like, and type
 
     git clone https://github.com/ePMC-team/ePMC <epmc>
 
