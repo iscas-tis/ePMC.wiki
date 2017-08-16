@@ -9,7 +9,7 @@ This tutorial has been tested on the following distributions:
 
 You can either download the packaged source code (.zip) from the GitHub website, or simply clone the repository to local file system by
 
-    git clone https://github.com/ePMC-team/ePMC.git
+    git clone https://github.com/ePMC-team/ePMC
 
 **NOTE**: `git` is preinstalled in most popular Linux distribution. Otherwise, you need to install it manually. For example, in Debian-based distributions, use
 
