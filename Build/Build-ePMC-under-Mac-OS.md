@@ -33,7 +33,7 @@ You can install maven simplly with home brew:
 
 Open the terminal app and type
 
-    svn co ... <epmc>
+    git clone https://github.com/ePMC-team/ePMC <epmc>
 
 In the following part, we'll use <epmc> to denote the path where you put our source code.
 
