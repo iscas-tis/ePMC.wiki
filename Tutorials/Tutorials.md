@@ -1,7 +1,7 @@
 ## Running EPMC in Command Line
-###  Help 
+###  Help
 
-EPMC can be started using java -jar epmc.jar,  which is equal to the following command.
+In order to get the usage information of EPMC, one can start EPMC by following command:
 
 <code>
 java -jar epmc.jar help
@@ -12,7 +12,7 @@ java -jar epmc.jar help
 There are three running modes in EPMC
 
 <code>
-java -jar epmc.jar 
+java -jar epmc.jar
 </code>
 
 ### Specify input models and properties
@@ -21,66 +21,44 @@ java -jar epmc.jar
 
 ## Adding a Plugin in EPMC
 ### How Plugin System Works
-A plugin should consist of following components:
- - a resource directory under src/main where you can put your messages resources,
- - a message class (optional) in which you can load your messages from the resource files,
- - an option class (optional) in which you can create your options for the plugin and one can choose the options via command line,
- - your implementation of something you need.
- - BeforeOptionsCreation
- During the execution of the model checker, the main program will load the plugin via
- - a class (required) which implements the interface AfterOptionsCreation and tells the main program how to load this plugin and.
+A plugin consists of following components:
+ - a **resource** directory under src/main where you can put your messages resources;
+ - a **message** class (optional) in which you can load your messages from the resource files during runtime;
+ - an **option** class (optional) in which you can create your options for the plugin and one can choose the options via command line,
+ - your implementation of something you need;
+ - **BeforeOptionsCreation** by which the main program can load the plugin during the execution of the model checker;
+ - a class (required) implements the interface **AfterOptionsCreation** and it tells the main program how to load this plugin and calls the **process** function defined in AfterOptionsCreation interface;
+ - **MANIFEST** file to specify its dependencies on other plugins.
 
-calling the **process** function defined in AfterOptionsCreation interface.
-
-load list of plugins jar file of iscasmc
-
-each plugin dependencies in MANIFEST
-
-compile a list of classes interfaces
-
-five different terms of
-propertysolver special interfaces implemented
-
-implementation of binary decision diagrams
-
-dependencies specified in MANIFEST
-
-AfterOptionsCreation find according class executed AfterOptionsCreation
-
-in order they are loaded, propertysolver (sequence of given order)
-plugins system manipulates the order of loading
-
-
-
-## Create Your First Plugin for ePMC
+### Create Your First Plugin for ePMC
 The easiest way to create your first plugin under the directory **plugins** is to
-copy one plugin, say propertysolver-pctl and make following changes accordingly.
-Suppose the name of your plugin is propertysolver-reachability, you should make
-some changes for it:
-- pom.xml. replace propertysolver-pctl with propertysolver-reachability;
-- MANIFEST.mf under resource. change the plugin name and plugin dependencies accordingly;
-- .project . change project name accordingly.
+copy one plugin, say propertysolver-pctl and make following changes. Suppose the name of your plugin is propertysolver-reachability, you should then make
+the following changes:
+- In **pom.xml**, you should replace propertysolver-pctl with propertysolver-reachability;
+- In **MANIFEST.mf** under resource folder, you should change the plugin name and plugin dependencies accordingly;
+- In **.project**, you should change project name accordingly.
 
 Once you have done above changes, you are ready to implement your own plugin.
+Now you are going to implement your first model checker which can only handles formula P=? [F p] over DTMCS. Every new probabilistic model checker is required to implement the **PropertySolver** interface.
 
 ```java
 public final class PropertySolverExplicitReachability implements PropertySolver {
     /**
     	give the identifier for your property solver, in ePMC
     	we recommend you to first give the solver name and then engine name
-    */ 
+    */
 
     public final static String IDENTIFIER = "reachability-explicit";
 
 	/**
     	give the identifier for your property solver, in ePMC
     	we recommend you to first give the solver name and then engine name
-    */ 
+    */
     @Override
     public String getIdentifier() {
         return IDENTIFIER;
     }
-    
+
 	/** setModelchecker will be called by the main program
 	    to establish the procedure for model checking */
     @Override
@@ -94,7 +72,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
         //this.contextExpression = modelChecker.getContextExpression();
         this.contextValue = modelChecker.getModel().getContextValue();
     }
-    
+
 	@Override
 	public void setProperty(Expression property) {
 		this.property = property;
@@ -130,7 +108,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
             throws EPMCException {
         // set states we are interested in
     	this.computeForStates = (StateSetExplicit) states;
-        
+
     	// use propertysolver propositional to check the innners
         StateSet allStates = UtilGraph.computeAllStatesExplicit(modelChecker.getLowLevel());
         Set<Expression> inners = UtilReachability.collectReachabilityInner(property);
@@ -139,7 +117,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
             UtilGraph.registerResult(graph, inner, innerResult);
         }
         allStates.close();
-        
+
         BitSet oneStates = UtilBitSet.newBitSetUnbounded();        
         // collect all states which satisfied the propositional formula property
         Expression[] expressions = inners.toArray(new Expression[0]);
@@ -147,12 +125,12 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
         for (int varNr = 0; varNr < expressions.length; varNr++) {
             evalValues[varNr] = expressions[varNr].getType(modelChecker.getLowLevel()).newValue();
         }
- 
+
         ExpressionTemporal propertyTemporal = (ExpressionTemporal)property;
         // evaluator for propositional formula a out of F a
         EvaluatorExplicitBoolean evaluator = UtilEvaluatorExplicit.newEvaluatorBoolean(
         		propertyTemporal.getOperand1(), graph, expressions);
-        
+
         for (int node = 0; node < graph.getNumNodes(); node ++) {
             graph.queryNode(node);
             // collect the truth value of all atomic propositions in this state
@@ -160,12 +138,12 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
                 evalValues[exprNr] = graph.getNodeProperty(expressions[exprNr]).get();
             }
 
-            // check whether current state satisfies a out of F a 
+            // check whether current state satisfies a out of F a
             // under the satisfaction values of inners
             boolean sat = evaluator.evaluateBoolean(evalValues);
 
             if (sat)  oneStates.set(node);
-            
+
         }
         Log log = graph.getOptions().get(OptionsMessages.LOG);
         log.send(MessagesReachability.REACHABILITY_NUM_ONE_STATES, graph.getNumNodes(), oneStates.cardinality());
@@ -173,9 +151,9 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
         ValueArrayAlgebra results = UtilReachability.computeReachabilityProbability(graph, oneStates);
         return prepareStateMap(results);
     }
-    
 
-    
+
+
     /** get results for states we are interested in */
     private StateMap prepareStateMap(ValueArrayAlgebra values) {
     	TypeArray typeArray = TypeWeight.get(contextValue).getTypeArray();
@@ -186,7 +164,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
             values.get(val, i);
             resultValues.set(val, i);
         }
-        
+
         return UtilGraph.newStateMap(computeForStates.clone(), resultValues);
     }
 
@@ -199,7 +177,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
         if (!(modelChecker.getEngine() instanceof EngineExplicit)) {
             return false;
         }
-        
+
         Semantics semantics = modelChecker.getModel().getSemantics();
         // only allow DTMC
         if (! SemanticsDTMC.isDTMC(semantics)) {
@@ -209,13 +187,13 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
         if (!(property instanceof ExpressionQuantifier)) {
             return false;
         }
-        
+
         ExpressionQuantifier propertyQuantifier = (ExpressionQuantifier) property;
         // only allow F a
         if (!UtilReachability.isReachability(propertyQuantifier.getQuantified())) {
             return false;
         }
-        
+
         // check whether atomic propositions can be handled by propertysolver-propositional (if exists)
         Set<Expression> inners = UtilReachability.collectReachabilityInner(propertyQuantifier.getQuantified());
         StateSet allStates = UtilGraph.computeAllStatesExplicit(modelChecker.getLowLevel());
@@ -246,7 +224,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
     	// will be used in compute SCCs
     	required.add(CommonProperties.STATE);
     	required.add(CommonProperties.PLAYER);
-    	
+
     	ExpressionQuantifier propertyQuantifier = (ExpressionQuantifier) property;
     	// collect atomic propositions in the formula
         Set<Expression> inners = UtilReachability.collectReachabilityInner(propertyQuantifier.getQuantified());
@@ -258,7 +236,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
         }
     	return required;
     }
-    
+
     @Override
     public Set<Object> getRequiredEdgeProperties() throws EPMCException {
     	Set<Object> required = new LinkedHashSet<>();
@@ -268,7 +246,3 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
     }
 }
 ```
-
-    
-
-
