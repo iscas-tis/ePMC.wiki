@@ -49,7 +49,11 @@ Don't forget to add paths of both MinGW and MSYS binaries to `$PATH`. In my case
 
 ## Get the Source Code
 
-Go to the folder where you want to place our code, right click anywhere and choose `Tortise SVN Checkout`. In the following part, we'll use <epmc> to denote the path where you put our source code.
+You can either download the source code from Github manually, or jump into CMD, and
+
+    git clone https://github.com/ePMC-team/ePMC <epmc>
+
+Here we use <epmc> to denote the path where you put our source code.
 
 ## Build the Core
 
