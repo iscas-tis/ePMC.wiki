@@ -46,5 +46,6 @@ java -jar epmc-standard.jar check --model-input-files dice.prism --property-inpu
 Since EPMC supports both PRISM language and JANI specification, we have to specify the input format in the command line explicitly.
 ## Further References
 [1] D. Knuth and A. Yao. The complexity of nonuniform random number generation. In Algorithms and Complexity: New Directions and Recent Results, Academic Press. 1976.
+
 [2] The die example. http://www.prismmodelchecker.org/tutorial/die.php. 2017
 ## FAQ
