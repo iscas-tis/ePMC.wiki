@@ -1,7 +1,27 @@
 ## Running EPMC in Command Line
+==== Help ====
 
-## Adding a new plugin in EPMC
+EPMC can be started using java -jar epmc.jar,  which is equal to the following command.
 
+<code>
+java -jar epmc.jar help
+</code>
+
+==== Command Line functionalities ====
+
+There are three running modes in EPMC
+The command to run ROLL in automatic mode to learn the Büchi automaton given by aut.ba is:
+<code>
+java -jar epmc.jar 
+</code>
+
+==== Input Models ====
+
+==== Input Properties ====
+
+==== Computation Engines ====
+
+## Adding a Plugin in EPMC
 ### How Plugin System Works
 A plugin should consist of following components:
  - a resource directory under src/main where you can put your messages resources,
