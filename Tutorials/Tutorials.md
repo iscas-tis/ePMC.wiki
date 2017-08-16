@@ -63,7 +63,7 @@ some changes for it:
 
 Once you have done above changes, you are ready to implement your own plugin.
 
-<code>
+```java
 public final class PropertySolverExplicitReachability implements PropertySolver {
     /**
     	give the identifier for your property solver, in ePMC
@@ -266,8 +266,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
     	required.add(CommonProperties.WEIGHT);
     	return required;
     }
-</code>
-
+```
 
     
 
