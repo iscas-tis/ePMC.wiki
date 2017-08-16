@@ -6,7 +6,7 @@ To obtain our model checkers, you can either
 - Download our [**pre-built packages**]()
 
 ## A Knuth-Yao dice program
-This is a simple probabilistic algorithm due to Knuth and Yao [KY76]. The program depicted in the following picture formulates a 6-sided die with a fair coin. The idea of the algorithm is as follows. Starting from step 0 (i.e. the circle labelled s0), at every step a coin is tossed and there is 50% chance of taking each of the two possible choices. The algorithm terminates when you reach one of the values for the die on the bottom.
+This is a simple probabilistic algorithm due to Knuth and Yao [KY76]. The program depicted in the following picture formulates a 6-sided die with a fair coin. The idea of the algorithm is as follows. Starting from step 0 (i.e. the circle labelled s_0), at every step a coin is tossed and there is 50% chance of taking each of the two possible choices. The algorithm terminates when you reach one of the values for the die on the bottom.
 ![](pics/dice.png)
 ```
 dtmc
