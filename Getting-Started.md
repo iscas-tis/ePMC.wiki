@@ -32,7 +32,18 @@ module dice
 
 endmodule
 ```
+Since we have formulated a 6-sided die by a fair coin, what we are going to do next is to prove that the 6-sided die indeed gives us every face with probability 1/6. This property
+can be expressed by the following PCTL formula:
 
+```c
+P=1/6 [F (s=7&d=1)] & P=1/6 [F (s=7&d=2)] & P=1/6 [F (s=7&d=3)] & P=1/6 [F (s=7&d=4)] & P=1/6 [F (s=7&d=5)] & P=1/6 [F (s=7&d=6)]
+```
+
+To verify whether the PCTL holds in the DTMCs, we run EPMC with following command line:
+```
+java -jar epmc-standard.jar check --model-input-files dice.prism --property-input-files dice.prop --model-input-type prism --property-input-type prism
+```
+Since EPMC supports both PRISM language and JANI specification, we have to specify the input format in the command line explicitly.
 ## Further References
 
 ## FAQ
