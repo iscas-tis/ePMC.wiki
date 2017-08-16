@@ -6,7 +6,7 @@ To obtain our model checkers, you can either
 - Download our [**pre-built packages**](jars/epmc-standard.jar)
 
 ## A Knuth-Yao dice program
-This is a simple probabilistic algorithm due to Knuth and Yao [KY76]. The program depicted in the following picture formulates a 6-sided die with a fair coin. The algorithm starts from step the circle s<sub>0</sub>, at every step a coin is tossed and there is 50% chance of taking each of the two possible choices. The algorithm terminates when you reach one of the values for the die on the bottom.
+This is a simple probabilistic algorithm due to Knuth and Yao [1]. The program depicted in the following picture formulates a 6-sided die with a fair coin. The algorithm starts from step the circle s<sub>0</sub>, at every step a coin is tossed and there is 50% chance of taking each of the two possible choices. The algorithm terminates when you reach one of the values for the die on the bottom.
 
 ![](pics/dice.png)
 
@@ -45,5 +45,6 @@ java -jar epmc-standard.jar check --model-input-files dice.prism --property-inpu
 ```
 Since EPMC supports both PRISM language and JANI specification, we have to specify the input format in the command line explicitly.
 ## Further References
-
+[1] D. Knuth and A. Yao. The complexity of nonuniform random number generation. In Algorithms and Complexity: New Directions and Recent Results, Academic Press. 1976.
+[2] The die example. http://www.prismmodelchecker.org/tutorial/die.php. 2017
 ## FAQ
