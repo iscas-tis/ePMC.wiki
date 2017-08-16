@@ -1,5 +1,5 @@
 ## Running EPMC in Command Line
-==== Help ====
+###  Help 
 
 EPMC can be started using java -jar epmc.jar,  which is equal to the following command.
 
@@ -7,19 +7,17 @@ EPMC can be started using java -jar epmc.jar,  which is equal to the following c
 java -jar epmc.jar help
 </code>
 
-==== Command Line functionalities ====
+### Command Line functionalities
 
 There are three running modes in EPMC
-The command to run ROLL in automatic mode to learn the Büchi automaton given by aut.ba is:
+
 <code>
 java -jar epmc.jar 
 </code>
 
-==== Input Models ====
+### Specify input models and properties
 
-==== Input Properties ====
-
-==== Computation Engines ====
+### Specify useful options
 
 ## Adding a Plugin in EPMC
 ### How Plugin System Works
@@ -65,7 +63,7 @@ some changes for it:
 
 Once you have done above changes, you are ready to implement your own plugin.
 
-
+<code>
 public final class PropertySolverExplicitReachability implements PropertySolver {
     /**
     	give the identifier for your property solver, in ePMC
@@ -268,7 +266,7 @@ public final class PropertySolverExplicitReachability implements PropertySolver 
     	required.add(CommonProperties.WEIGHT);
     	return required;
     }
-    
+</code>
 
 
     
