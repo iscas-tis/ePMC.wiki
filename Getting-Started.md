@@ -6,7 +6,7 @@ To obtain our model checkers, you can either
 - Download our [**pre-built packages**](jars/epmc-standard.jar)
 
 ## Your first probabilistic model
-We introduce a simple probabilistic algorithm by Knuth and Yao [1], which is known as Knuth-Yao die program. The program depicted in the following picture formulates a 6-sided die with a fair coin. The algorithm starts from step the circle s<sub>0</sub>, at every step a coin is tossed and there is 50% chance of taking each of the two possible choices. The algorithm terminates when you reach one of the values for the die on the bottom.
+We introduce a simple probabilistic algorithm by Knuth and Yao [1], which is known as Knuth-Yao die program. The program depicted in the following picture formulates a 6-sided die with a fair coin. The algorithm starts from the step s<sub>0</sub>, at every step a coin is tossed and there is 50% chance of taking each of the two possible choices. The algorithm terminates when you reach one of the values for the die on the bottom.
 
 ![](pics/dice.png)
 
