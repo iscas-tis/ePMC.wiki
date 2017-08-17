@@ -36,6 +36,7 @@ Open the terminal app and type
     git clone https://github.com/ePMC-team/ePMC <epmc>
 
 In the following part, we'll use <epmc> to denote the path where you put our source code.
+**Path with whitespaces, e.g. `/home/user/local proj/epmc`, leads to compile error of C codes (embedded in some plugins). So never put epic under such paths.**
 
 ## Build the Core
 
