@@ -73,14 +73,16 @@ P=1/6 [F (s=7&d=1)] & P=1/6 [F (s=7&d=2)] & P=1/6 [F (s=7&d=3)] & P=1/6 [F (s=7&
 There are many useful options we might be happy to use in the following:
 * **Model Checking Engine**
 ```
---engine dd | explicit
+--engine <explicit|explorer|dd> 
 ```
 Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explicit engine, or **(Multi-Terminal) Binary Decision Diagram**, i.e., dd engine, to store the model and to verify the properties.
 
-* **SCC decomposition**
+* **Symbolic SCC decomposition**
 ```
-...
+ --dd-scc-algorithm <chatterjee|bloem>
 ```
+Our SCC decomposition is the well-konwn **tarjan** algorithm when we use explicit engine. As for dd engine, by default we use **bloem** algorithm to compute SCCs, but we can also use **chatterjee** algorithm with above option.
+ 
 ## Adding a Plugin in EPMC
 ### How Plugin System Works
 A plugin consists of following components:
