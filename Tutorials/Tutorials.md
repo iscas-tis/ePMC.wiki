@@ -89,7 +89,7 @@ Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explici
         default: cudd-mtbdd
 ```
 If you use dd engine, you can also specify which decision diagrams you want to use. By default, we use **cudd** as the backend package to support (multi-terminal) decision diagrams. But we also support other dd packages like 
-BuDDy, CacBDD, JDD and Sylvan. For more information on decision diagrams, please read our [Plugins in EPMC](../wiki/Plugins-in-ePMC) page.
+**buddy**, **cacbdd**, **jdd** and **sylvan**. For more information on decision diagrams, please read our [Plugins in EPMC](../wiki/Plugins-in-ePMC) page.
 
 * **Symbolic SCC decomposition**
 ```
