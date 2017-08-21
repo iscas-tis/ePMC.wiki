@@ -42,7 +42,7 @@ Afterwards, you can specify the input model file and the input property file as 
 ```
 --model-input-files dice.prism --property-input-files dice.prop
 ```
-Thus, we can use the following command to verify whether the algorithm in [Getting Started](../Getting-Started.md) is correct.
+Thus, we can use the following command to verify whether the algorithm in [Getting Started](../Getting-Started) is correct.
 ```
 java -jar epmc-standard.jar check --model-input-type prism --model-input-files dice.prism --property-input-files dice.prop
 ```  
