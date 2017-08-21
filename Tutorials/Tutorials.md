@@ -66,7 +66,12 @@ There are many useful options we might be happy to use in the following:
 ```
 --engine dd | explicit
 ```
-Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explicit engine, or **(Multi-Terminal) Binary Decision Diagram**, that is, dd engine, to store the model and verify the properties.
+Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explicit engine, or **(Multi-Terminal) Binary Decision Diagram**, i.e., dd engine, to store the model and to verify the properties.
+
+* **SCC decomposition**
+```
+...
+```
 ## Adding a Plugin in EPMC
 ### How Plugin System Works
 A plugin consists of following components:
