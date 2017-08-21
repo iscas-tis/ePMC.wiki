@@ -57,7 +57,7 @@ java -jar epmc-standard.jar check --model-input-type prism --model-input-files d
 ```  
 The output of the EPMC will be the following:
 ```
-Running EPMC revision dff98f01ca4e36ac416466cb84c95ef2a9e011cd
+Running EPMC revision c87fd044fea3038efc0ab3a343830f319803165a
 Assertions are disabled. In case of incorrect results or otherwise strange behaviour, please run the JVM with "-ea" parameter.
 Starting model checking...
 Analysing property P=1/6 [F (s=7&d=1)] & P=1/6 [F (s=7&d=2)] & P=1/6 [F (s=7&d=3)] & P=1/6 [F (s=7&d=4)] & P=1/6 [F (s=7&d=5)] & P=1/6 [F (s=7&d=6)]
