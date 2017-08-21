@@ -104,7 +104,7 @@ Our SCC decomposition is the well-konwn **tarjan** algorithm when we use explici
 --graphsolver-iterative-method <jacobi|gauss-seidel>
        default: gauss-seidel
 ```
-
+In probabilistic model checking, we have to compute the reachability probability which is reduced to solve an linear equation system. In practice, we use iteration method like **Jacobi** and **Gauss-Seidel** to solve the equation system. With this method, you can specify the iteration method you want to use in the model checking procedure.
 ## Adding a Plugin in EPMC
 ### How Plugin System Works
 A plugin consists of following components:
