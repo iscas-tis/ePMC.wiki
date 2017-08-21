@@ -7,13 +7,27 @@ In order to get the usage information of EPMC, one can start EPMC by following c
 java -jar epmc.jar help
 </code>
 
-### Command Line functionalities
+The command should output following message:
+```
+EPMC: Extensible Probabilistic Model Checker
 
-There are three running modes in EPMC
+Running EPMC revision dff98f01ca4e36ac416466cb84c95ef2a9e011cd
+Usage: <epmc> <command> [program-options]
 
-<code>
-java -jar epmc.jar
-</code>
+Available commands:
+
+Available program options:
+...
+```
+where EPMC revision may change sometimes. The command in the usage specify the task
+you want to complete, currently we support 5 types of commands, namely
+* **check**. This command takes as input a model and properties to verify whether the input model satisfies all input properties.
+* **explore**. This command takes as input a model and build the explicit state space for the input model.
+* **expression2automaton**. This command takes as input PLTL formulae and call the spot tool to build the corresponding automata.
+* **help**. This command is used to print out the usage information for EPMC.
+* **lump**. This command takes as input a model and use bisimulation algorithm to reduce the state space of the input model.
+
+The program options specify detailed options for EPMC to complete the input task, such as the data structure, the SCC decomposition algorithm and other useful self-controlled options to be used in the task. We will come to those options in the following.
 
 ### Specify input models and properties
 
