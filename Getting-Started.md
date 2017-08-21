@@ -45,7 +45,7 @@ java -jar epmc-standard.jar check --model-input-files dice.prism --property-inpu
 ```
 As expected, EPMC will report **true** on this model checking task, which confirms the correctness of the Knuth-Yao die program. 
 
-**Congratulations !!!**, you have already completed your first model checking task by EPMC. 
+**Congratulations !!!** You have already completed your first model checking task by EPMC. 
 
 Since EPMC supports both PRISM language and JANI specification, we have to specify the input format in the command line explicitly. For more information on how to use EPMC, please read our [**Tutorials**](./Tutorials/Tutorials).
 ## Further References
