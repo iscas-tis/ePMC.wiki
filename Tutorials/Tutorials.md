@@ -51,7 +51,7 @@ Afterwards, you can specify the input model file and the input property file as 
 ```
 --model-input-files dice.prism --property-input-files dice.prop
 ```
-Thus, we can use the following command to verify whether the algorithm in [Getting Started](../Getting-Started) is correct.
+Thus, we can use the following command to verify whether the algorithm in [Getting Started](../wiki/Getting-Started) is correct.
 ```
 java -jar epmc-standard.jar check --model-input-type prism --model-input-files dice.prism --property-input-files dice.prop
 ```  
@@ -89,7 +89,7 @@ Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explici
         default: cudd-mtbdd
 ```
 If you use dd engine, you can also specify which decision diagrams you want to use. By default, we use **cudd** as the backend package to support (multi-terminal) decision diagrams. But we also support other dd packages like 
-BuDDy, CacBDD, JDD and Sylvan. For more information on decision diagrams, please read our [Plugins in EPMC](../Plugins-in-ePMC) page.
+BuDDy, CacBDD, JDD and Sylvan. For more information on decision diagrams, please read our [Plugins in EPMC](../wiki/Plugins-in-ePMC) page.
 
 * **Symbolic SCC decomposition**
 ```
