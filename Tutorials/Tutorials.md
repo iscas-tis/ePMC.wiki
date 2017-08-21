@@ -3,9 +3,9 @@
 
 In order to get the usage information of EPMC, one can start EPMC by following command:
 
-<code>
+```
 java -jar epmc.jar help
-</code>
+```
 
 The command should output following message:
 ```
