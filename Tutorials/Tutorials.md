@@ -30,13 +30,35 @@ you want to complete, currently we support 5 types of commands, namely
 The program options specify detailed options for EPMC to complete the input task, such as the data structure, the SCC decomposition algorithm and other useful self-controlled options to be used in the task. We will go to those options in the following.
 
 ### Specify input models and properties
-To use EPMC to complete a model checking task, the easiest way is to use check command and only provide the input model and the properties. In EPMC, we support two kinds of model format, namely PRISM and JANI. Therefore you have to first specify which kind of format you provide using following option.
+To use EPMC to complete a model checking task, the easiest way is to use check command and to only provide the input model and the properties. In EPMC, we support two kinds of model formats, namely PRISM and JANI. Therefore you have to first specify which kind of format you provide using following option.
 ```
---model-input-type prism | jani
+--model-input-type prism
+```
+or 
+```
+--model-input-type jani
 ```
 Afterwards, you can specify the input model file and the input property file as follows.
 ```
 --model-input-files dice.prism --property-input-files dice.prop
+```
+Thus, we can use the following command to verify whether the algorithm in [Getting-Started](../Getting-Started) is correct.
+```
+java -jar epmc-standard.jar check --model-input-type prism --model-input-files dice.prism --property-input-files dice.prop
+```  
+The output of the EPMC will be the following:
+```
+Running EPMC revision dff98f01ca4e36ac416466cb84c95ef2a9e011cd
+Assertions are disabled. In case of incorrect results or otherwise strange behaviour, please run the JVM with "-ea" parameter.
+Starting model checking...
+Analysing property P=1/6 [F (s=7&d=1)] & P=1/6 [F (s=7&d=2)] & P=1/6 [F (s=7&d=3)] & P=1/6 [F (s=7&d=4)] & P=1/6 [F (s=7&d=5)] & P=1/6 [F (s=7&d=6)]
+Starting to build model...
+Building model done. 13 states. Time for model exploration: 0 seconds.
+Starting iteration...
+...
+Done. Did 0 iterations in 0 seconds.
+Finished model checking. Time required: 1 seconds
+P=1/6 [F (s=7&d=1)] & P=1/6 [F (s=7&d=2)] & P=1/6 [F (s=7&d=3)] & P=1/6 [F (s=7&d=4)] & P=1/6 [F (s=7&d=5)] & P=1/6 [F (s=7&d=6)]: true
 ```
 ### Specify useful options
 
