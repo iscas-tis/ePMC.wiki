@@ -43,9 +43,11 @@ To verify whether the PCTL holds in the DTMCs, we run EPMC with following comman
 ```
 java -jar epmc-standard.jar check --model-input-files dice.prism --property-input-files dice.prop --model-input-type prism --property-input-type prism
 ```
-As expected, EPMC will report **true** on this model checking task, which confirms the correctness of the Knuth-Yao die program. Since EPMC supports both PRISM language and JANI specification, we have to specify the input format in the command line explicitly.
+As expected, EPMC will report **true** on this model checking task, which confirms the correctness of the Knuth-Yao die program. 
 
-For more information on how to use EPMC, please read our [**Tutorials**](./Tutorials/Tutorials).
+**Congratulations !!!**, you have already completed your first model checking task by EPMC. 
+
+Since EPMC supports both PRISM language and JANI specification, we have to specify the input format in the command line explicitly. For more information on how to use EPMC, please read our [**Tutorials**](./Tutorials/Tutorials).
 ## Further References
 [1] D. Knuth and A. Yao. The complexity of nonuniform random number generation. In Algorithms and Complexity: New Directions and Recent Results, Academic Press. 1976.
 
