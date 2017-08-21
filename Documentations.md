@@ -14,3 +14,4 @@ Plugins
 
 Tutorials
 ---
+- [**Tutorials**](./Tutorials/Tutorials)
