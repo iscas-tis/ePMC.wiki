@@ -27,10 +27,17 @@ you want to complete, currently we support 5 types of commands, namely
 * **help**. This command is used to print out the usage information for EPMC.
 * **lump**. This command takes as input a model and use bisimulation algorithm to reduce the state space of the input model.
 
-The program options specify detailed options for EPMC to complete the input task, such as the data structure, the SCC decomposition algorithm and other useful self-controlled options to be used in the task. We will come to those options in the following.
+The program options specify detailed options for EPMC to complete the input task, such as the data structure, the SCC decomposition algorithm and other useful self-controlled options to be used in the task. We will go to those options in the following.
 
 ### Specify input models and properties
-
+To use EPMC to complete a model checking task, the easiest way is to use check command and only provide the input model and the properties. In EPMC, we support two kinds of model format, namely PRISM and JANI. Therefore you have to first specify which kind of format you provide using following option.
+```
+--model-input-type prism | jani
+```
+Afterwards, you can specify the input model file and the input property file as follows.
+```
+--model-input-files dice.prism --property-input-files dice.prop
+```
 ### Specify useful options
 
 ## Adding a Plugin in EPMC
