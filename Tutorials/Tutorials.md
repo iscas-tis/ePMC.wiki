@@ -60,8 +60,13 @@ Done. Did 0 iterations in 0 seconds.
 Finished model checking. Time required: 1 seconds
 P=1/6 [F (s=7&d=1)] & P=1/6 [F (s=7&d=2)] & P=1/6 [F (s=7&d=3)] & P=1/6 [F (s=7&d=4)] & P=1/6 [F (s=7&d=5)] & P=1/6 [F (s=7&d=6)]: true
 ```
-### Specify useful options
-
+### Other useful options
+There are many useful options we might be happy to use in the following:
+* **Model Checking Engine**
+```
+--engine dd | explicit
+```
+Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explicit engine, or **(Multi-Terminal) Binary Decision Diagram**, that is, dd engine, to store the model and verify the properties.
 ## Adding a Plugin in EPMC
 ### How Plugin System Works
 A plugin consists of following components:
