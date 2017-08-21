@@ -76,7 +76,7 @@ There are many useful options we might be happy to use in the following:
 --engine <explicit|explorer|dd> 
        default: explicit
 ```
-Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explicit engine, or **(Multi-Terminal) Binary Decision Diagram**, i.e., dd engine, to store the model and to verify the properties.
+Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explicit engine, or **(Multi-Terminal) Binary Decision Diagram**, i.e., dd engine, to store the model and to verify the properties. Note that explorer engine only explores the state space of the input model and reports statistics of the model like the number of states and transitions.
 
 * **Decision Diagram packages**
 ```
