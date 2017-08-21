@@ -77,6 +77,20 @@ There are many useful options we might be happy to use in the following:
 ```
 Similar as PRISM model checker, we also can use **Sparse Matrix**, i.e., explicit engine, or **(Multi-Terminal) Binary Decision Diagram**, i.e., dd engine, to store the model and to verify the properties.
 
+* **Decision Diagram packages**
+```
+--dd-binary-engine
+        DD engine to use for binary decision diagrams
+        type: <cudd>
+        default: cudd
+--dd-multi-engine
+        DD engine to use for multi-terminal decision diagrams
+        type: <cudd-mtbdd>
+        default: cudd-mtbdd
+```
+If you use dd engine, you can also specify which decision diagrams you want to use. By default, we use **cudd** as the backend package to support (multi-terminal) decision diagrams. But we also support other dd packages like 
+BuDDy, CacBDD, JDD and Sylvan. For more information on decision diagrams, please read our [Plugins in EPMC](../Plugins-in-ePMC) page.
+
 * **Symbolic SCC decomposition**
 ```
  --dd-scc-algorithm <chatterjee|bloem>
