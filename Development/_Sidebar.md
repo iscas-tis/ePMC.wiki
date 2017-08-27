@@ -1,5 +1,5 @@
 Getting Involved
 ===
 
-- Introduction of Plugin System
-- [Your First Plugin](../Your-First-Plugin.md)
+- [Introduction of Plugin System](./Add-a-Plugin-in-EPMC)
+- [Your First Plugin](../Your-First-Plugin)
