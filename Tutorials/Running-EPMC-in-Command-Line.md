@@ -1,12 +1,15 @@
 ## Running EPMC in Command Line
 
-In order to get the usage information of EPMC, one can start EPMC by following command:
+### Commands and Options
+
+EPMC is designed to support various types of plugins. Consequently, the packaged binaries are labelled as different distributions, according to the different included plugins. Different distributions may support different commands and options.
+In order to get the usage information of a EPMC binary jar-package, one can start EPMC by following command:
 
 ```
 java -jar epmc.jar help
 ```
 
-The command should output following message:
+The command should print the following message (here we use the standard distribution as an example)
 ```
 EPMC: Extensible Probabilistic Model Checker
 
@@ -25,8 +28,10 @@ Available commands:
 Available program options:
 ...
 ```
-where EPMC revision may change sometimes. The command in the usage specify the task
-you want to complete, currently we support 7 types of commands, namely
+where EPMC revision may change sometimes. 
+
+`<command>` in the usage specify the task
+you want to complete. Currently we support 7 types of commands, namely
 * **check**. This command takes as input a model and properties to verify whether the input model satisfies all input properties.
 * **explore**. This command takes as input a model and build the explicit state space for the input model.
 * **expression2automaton**. This command takes as input PLTL formulae and call the spot tool to build the corresponding automata.
