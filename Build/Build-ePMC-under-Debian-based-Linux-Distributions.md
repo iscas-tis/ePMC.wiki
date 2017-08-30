@@ -23,9 +23,8 @@ to install `git`.
 
 As some of our plugins depend on some features that openjdk doesn't support, we strongly suggest you to choose **Oracle JDK** instead. And the version should not be earlier than 8.0.
 
-First, you should download JDK (8.0+) for linux from [the offcial web site](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Or simply use the following command to download JDK 8u111(64-bit version).
+First, you should download JDK (8.0+) for linux from [the offcial web site](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). And extract it:
 
-    wget http://222.29.159.114/files/522600000015DC81/download.oracle.com/otn-pub/java/jdk/8u111-b14/jdk-8u111-linux-x64.tar.gz
     tar -xvf jdk-8u111-linux-x64.tar.gz
     sudo mv jdk1.8.0_111 /usr/lib/jvm/oracle-jdk8
 
