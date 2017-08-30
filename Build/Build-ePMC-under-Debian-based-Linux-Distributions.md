@@ -40,6 +40,8 @@ Besides, you still have to set up the environment variables manually in `.bashrc
     export JAVA_HOME=/usr/lib/jvm/oracle-jdk8
     export PATH=$JAVA_HOME/bin:$PATH
 
+This modification will be applied after reboot. But you can use `source .bashrc` to make it work immediately.
+
 ### Maven
 
 Maven is a software project management and comprehension tool. It can be downloaded from the maven website (http://maven.apache.org/). This is needed to manage the compilation of the several components of IscasMC.
