@@ -32,6 +32,10 @@ You need to set this jdk as the default one, by
 
     sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/oracle-jdk8/bin/java 1
     sudo update-alternatives --config java
+    sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/oracle-jdk8/bin/javac 1
+    sudo update-alternatives --config javac
+    sudo update-alternatives --install /usr/bin/jar jar /usr/lib/jvm/oracle-jdk8/bin/jar 1
+    sudo update-alternatives --config jar
 
 and choose oracle jdk in the list. `update-alternatives` is **strongly** recommended to set Oracle JDK as the default provider of `java`. Because in some cases where users simply create a soft link of `java` to `/usr/bin`, `apt-get` doesn't know that java is already installed. And as a result, OpenJDK is wrongly installed and you may find errors when running ePMC.
 
