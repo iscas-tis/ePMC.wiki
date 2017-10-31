@@ -1,13 +1,10 @@
 ## What we need to do next:
 - **move sexpression to constraintsolver-isat3** (by Moritz)
 
-- **a develop guide to set up the environment for ePMC** (Li Yong, environment set up in eclipse, probably too easy)
+- **a develop guide to set up the environment for ePMC** (Andrea, environment set up in eclipse)
 
 - **guide to create a plugin in ePMC** (by Andrea and Li Yong, copy one to make changes accordingly, MANIFEST.mf, pom.xml, .project)
 
-- **choose a new name for ePMC** (by the group members)
-
-- **choose a license for ePMC** (by the group members)
 
 - **guide to build the library which can be used on platforms like Linux, Mac OS and Windows** (by Li Yi)
 
@@ -16,7 +13,7 @@
 ---
 
 ## What we have done:
-
+- **choosed GPL 3.0 for ePMC** (by the group members)
 - **renamed the plugins**
   -  automaton-schewe to automaton-determinisation
   -  krentinsky to automaton-generalized-rabin
