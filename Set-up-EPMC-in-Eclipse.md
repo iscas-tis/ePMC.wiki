@@ -17,6 +17,10 @@ Then select epmc project:
 
 5. Run configurations -> classpath > user entries > advanced options > add folders >
 choose "epmc/main/target/classes"
+Now if you run ePMC with main class "epmc.main.EPMC", you should get following output:
+```
+Type "<epmc> help" for usage description
+```
 
 In the following tutorial, you have to use epmc project.
 ## Print help message in Eclipse
