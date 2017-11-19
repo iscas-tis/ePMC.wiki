@@ -27,6 +27,7 @@ In the following tutorial, you have to use epmc project.
 Assume that we want to check the [Dice program](https://github.com/liyi-david/ePMC/wiki/Getting-Started).
 The model and property files are dice.prism and dice.pctl respectively. Then we first create new Java application 
 * Run configurations -> new Java application EPMC-check -> set main class as "epmc.main.EPMC"
+
 In order to allow epmc project to load all required plugins correctly, you have to provide the directories
 of plugins by adding following to running Arguments:
 check
