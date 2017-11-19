@@ -64,3 +64,10 @@ path/to/ePMC/plugins/propertysolver-operator/target/classes,
 path/to/ePMC/plugins/propertysolver-pctl/target/classes,
 path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes,
 ```
+
+Note that for the first time you may get some error message during iteration phase, you have to build
+ project "epmc-graphsolver-iterative" manually. 
+You may also have to build epmc-dd-buddy, epmc-dd-cacbdd, epmc-dd-cudd, epmc-dd-cudd-mtbdd, epmc-dd-sylvan
+and epmc-dd-sylvan-mtbdd the first time you want to use symbolic data structures in model checking. 
+The reason is that currently Eclipse is not able to automatically build C or C++ codes for you.
+  
