@@ -33,9 +33,9 @@ of plugins by adding following to running Arguments:
 ```
 check
 --model-input-files 
-/home/liyong/projects/liyong/git-repo/ePMC/examples/dice.prism
+path/to/dice.prism
 --property-input-files
-/home/liyong/projects/liyong/git-repo/ePMC/examples/dice.pctl 
+path/to/dice.pctl 
 --model-input-type 
 prism
 --property-input-type
