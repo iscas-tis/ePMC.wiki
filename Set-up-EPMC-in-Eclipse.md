@@ -24,3 +24,4 @@ In the following tutorial, you have to use epmc project.
 2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" to Arguments
 
 ## Run ePMC in Eclipse
+Assume that we want to check the dice program in 
