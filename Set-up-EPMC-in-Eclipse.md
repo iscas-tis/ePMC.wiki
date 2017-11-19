@@ -6,7 +6,7 @@ This tutorial has been tested on the following distributions:
 - Eclipse Oxegen
 - Javacc plugin in Eclipse
 
-## Configure ePMC in Eclipse
+## Set up ePMC in Eclipse
 1. Import ePMC -> General -> Existing Projects to Workspace
 2. Check Option Seach nested projects -> Uncheck epmc (path/to/ePMC/main)
 Then select epmc project:
