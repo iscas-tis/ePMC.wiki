@@ -24,4 +24,35 @@ In the following tutorial, you have to use epmc project.
 2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" to Arguments
 
 ## Run ePMC in Eclipse
-Assume that we want to check the [Dice Program](https://github.com/liyi-david/ePMC/wiki/Getting-Started)
+Assume that we want to check the [Dice program](https://github.com/liyi-david/ePMC/wiki/Getting-Started).
+The model and property files are dice.prism and dice.pctl respectively. Then we first create new Java application 
+* Run configurations -> new Java application EPMC-check -> set main class as "epmc.main.EPMC"
+In order to allow epmc project to load all required plugins correctly, you have to provide the directories
+of plugins by adding following to running Arguments:
+check
+--model-input-files 
+/home/liyong/projects/liyong/git-repo/ePMC/examples/dice.prism
+--property-input-files
+/home/liyong/projects/liyong/git-repo/ePMC/examples/dice.pctl 
+--model-input-type 
+prism
+--property-input-type
+prism
+--plugin 
+path/to/ePMC/plugins/util/target/classes,
+path/to/ePMC/plugins/value-basic/target/classes,
+path/to/ePMC/plugins/dd/target/classes,
+path/to/ePMC/plugins/expression-basic/target/classes,
+path/to/ePMC/plugins/command-check/target/classes,
+path/to/ePMC/plugins/graph/target/classes,
+path/to/ePMC/plugins/automata/target/classes,
+path/to/ePMC/plugins/algorithm/target/classes,
+path/to/ePMC/plugins/command-expression2automaton/target/classes,
+path/to/ePMC/plugins/graphsolver/target/classes,
+path/to/ePMC/plugins/graphsolver-iterative/target/classes,
+path/to/ePMC/plugins/jani-model/target/classes,
+path/to/plugins/prism-format/target/classes,
+path/to/ePMC/plugins/propertysolver-propositional/target/classes,
+path/to/ePMC/plugins/propertysolver-operator/target/classes,
+path/to/ePMC/plugins/propertysolver-pctl/target/classes,
+path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes,
