@@ -69,5 +69,5 @@ Note that for the first time you may get some error message during iteration pha
  project "epmc-graphsolver-iterative" manually. 
 You may also have to build epmc-dd-buddy, epmc-dd-cacbdd, epmc-dd-cudd, epmc-dd-cudd-mtbdd, epmc-dd-sylvan
 and epmc-dd-sylvan-mtbdd the first time you want to use symbolic data structures in model checking. 
-The reason is that currently Eclipse is not able to automatically build C or C++ codes for you.
+The reason is that currently Eclipse is not able to automatically build C or C++ codes in those projects.
   
