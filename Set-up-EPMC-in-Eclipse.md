@@ -17,3 +17,5 @@ Then select epmc project:
 
 5. Run configurations -> classpath > user entries > advanced options > add folders >
 choose "epmc/main/target/classes"
+
+## Run ePMC in Eclipse
