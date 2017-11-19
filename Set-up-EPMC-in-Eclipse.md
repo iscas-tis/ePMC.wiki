@@ -29,7 +29,7 @@ Suppose the model and property files are dice.prism and dice.pctl respectively.
 Then we first need to create new Java application say "EPMC-check" in Eclipse
 by Run configurations -> new Java application EPMC-check -> set main class as "epmc.main.EPMC"
 
-In order to allow epmc project to load all required plugins correctly, you have to provide the directories
+In order to allow epmc project to find all required plugins correctly, you have to provide the directories
 of plugins by adding following to running Arguments:
 ```
 check
