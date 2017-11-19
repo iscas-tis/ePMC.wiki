@@ -30,6 +30,7 @@ The model and property files are dice.prism and dice.pctl respectively. Then we 
 
 In order to allow epmc project to load all required plugins correctly, you have to provide the directories
 of plugins by adding following to running Arguments:
+```
 check
 --model-input-files 
 /home/liyong/projects/liyong/git-repo/ePMC/examples/dice.prism
@@ -57,3 +58,4 @@ path/to/ePMC/plugins/propertysolver-propositional/target/classes,
 path/to/ePMC/plugins/propertysolver-operator/target/classes,
 path/to/ePMC/plugins/propertysolver-pctl/target/classes,
 path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes,
+```
