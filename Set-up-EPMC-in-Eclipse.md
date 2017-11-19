@@ -24,7 +24,7 @@ In the following tutorial, you have to use epmc project.
 2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" to Arguments
 
 ## Run ePMC in Eclipse
-Assume that we want to check the [Dice program](https://github.com/liyi-david/ePMC/wiki/Getting-Started).
+Now we want to check the [Dice program](../wiki/Getting-Started).
 The model and property files are dice.prism and dice.pctl respectively. Then we first create new Java application 
 * Run configurations -> new Java application EPMC-check -> set main class as "epmc.main.EPMC"
 
