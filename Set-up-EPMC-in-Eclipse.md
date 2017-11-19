@@ -2,7 +2,7 @@ This tutorial has been tested on the following distributions:
 - Ubuntu 16.04 LTS, 64-bits
 ## Prerequisites
 
-- Java Development Kit (JDK 8.0)
+- Java Development Kit (currently only JDK 8.0 works)
 - Eclipse Oxegen
 - Javacc plugin in Eclipse
 
