@@ -18,4 +18,7 @@ Then select epmc project:
 5. Run configurations -> classpath > user entries > advanced options > add folders >
 choose "epmc/main/target/classes"
 
-## Run ePMC in Eclipse
+## Print help message in Eclipse
+First, you have to select epmc project
+1. Run configurations -> new Java application EPMC-help -> set main class as "epmc.main.EPMC"
+2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" to Arguments
