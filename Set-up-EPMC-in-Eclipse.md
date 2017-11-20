@@ -3,8 +3,9 @@ This tutorial has been tested on the following distributions:
 ## Prerequisites
 
 - Java Development Kit (currently only JDK 8.0 works)
-- Eclipse Oxegen
+- Eclipse Oxygen
 - Javacc plugin in Eclipse
+- SPOT 2.3.4 
 
 ## Set up ePMC in Eclipse
 1. Import ePMC -> General -> Existing Projects to Workspace
