@@ -25,7 +25,7 @@ Now if you run ePMC with main class "epmc.main.EPMC", you should get following o
 Type "<epmc> help" for usage description
 ```
 
-In the following tutorial, you have to use epmc project.
+In the following tutorial, the epmc project is used as the main project.
 ## Print help message in Eclipse
 1. Run configurations -> new Java application EPMC-help -> set main class as "epmc.main.EPMC"
 2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" to Arguments
