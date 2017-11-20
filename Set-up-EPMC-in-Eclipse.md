@@ -3,7 +3,7 @@ This tutorial has been tested on the following distributions:
 ## Prerequisites
 
 - Java Development Kit (currently only JDK 8.0 works)
-- Eclipse Oxygen
+- [Eclipse Oxygen](https://eclipse.org/oxygen/)
 - Javacc plugin in Eclipse
 - [SPOT](https://spot.lrde.epita.fr) (check whether ltl2tgba and autfilt work after installation)
 
