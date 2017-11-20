@@ -33,8 +33,7 @@ In the following tutorial, the epmc project is used as the main project.
 ## Run ePMC in Eclipse
 Now if you want to check the [Dice program](../wiki/Getting-Started) with ePMC in Eclipse.
 Suppose the model and property files are dice.prism and dice.pctl respectively.
-Then we first need to create new Java application say "EPMC-check" in Eclipse
-by Run configurations -> new Java application EPMC-check -> set main class as "epmc.main.EPMC"
+Then we first need to duplicate Java application "EPMC-help" to be Java application "EPMC-check" in Eclipse.
 
 In order to allow epmc project to find all required plugins, you have to provide the directories
 of plugins by adding following to running Arguments:
