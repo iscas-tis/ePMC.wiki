@@ -12,6 +12,7 @@ This tutorial has been tested on the following distributions:
 2. Check Option Seach nested projects -> Uncheck epmc (path/to/ePMC/main)
 
 Then select epmc project:
+
 3. Run configurations -> Arguments -> working directory -> workspace -> choose
  "epmc/main/target/classes"
 4. Run configurations -> classpath -> user entries -> add jars -> choose all jar files
