@@ -30,6 +30,18 @@ In the following tutorial, the epmc project is used as the main project.
 1. Run configurations -> duplicate "EPMC" to be Java application "EPMC-help" -> set main class as "epmc.main.EPMC"
 2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" to Arguments
 
+You will see the following output after pressing the run button.
+```
+EPMC: Extensible Probabilistic Model Checker
+
+Usage: <epmc> <command> [program-options]
+
+Available commands:
+  help .. Show program usage description
+
+Available program options:
+...
+```
 ## Run ePMC in Eclipse
 Now if you want to check the [Dice program](../wiki/Getting-Started) with ePMC in Eclipse.
 Suppose the model and property files are dice.prism and dice.pctl respectively.
