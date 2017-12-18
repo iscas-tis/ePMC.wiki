@@ -46,7 +46,7 @@ In the following part, we'll use <epmc> to denote the path where you put our sou
 ## Build the Plugins
 
 - Switch to the folder `<epmc>/plugins`
-- Type `sh build.sh` and the build process will start. Somehow I found that the build process on windows is a lit bit slow, so you may have to wait for a few minutes.
+- Type `./build.sh` and the build process will start. Somehow I found that the build process on windows is a lit bit slow, so you may have to wait for a few minutes.
 
 ## Package an ALL-IN-ONE jar file
 
@@ -55,7 +55,7 @@ Now let's jump to `<epmc>/distributions'. There's several pre-defined distributi
 Here we just show how to package the most commonly-used one, named `standard`:
 
     cd standard
-    sh build.sh
+    ./build.sh
     java -jar iscasmc-standard.jar help
 
 Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial]() to learn how to use this model checker :)
