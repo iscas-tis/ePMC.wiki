@@ -5,7 +5,7 @@ This tutorial has been tested on the following distributions:
 - Java Development Kit (currently only JDK 8.0 works)
 - [Eclipse Oxygen](https://eclipse.org/oxygen/)
 - Javacc plugin in Eclipse
-- [SPOT](https://spot.lrde.epita.fr) (check whether ltl2tgba and autfilt work after installation)
+- [SPOT](https://spot.lrde.epita.fr) (check whether ltl2tgba and autfilt work correctly after installation)
 
 ## Set up ePMC in Eclipse
 1. Import ePMC -> General -> Existing Projects to Workspace
