@@ -2,14 +2,14 @@ Create Your First Plugin for EPMC
 ===
 
 The easiest way to create your first plugin under the directory **plugins** is to
-copy one plugin, say propertysolver-pctl and make following changes. Suppose the name of your plugin is propertysolver-reachability, you should then make
-the following changes:
+copy one plugin, say propertysolver-pctl and make following changes. Suppose the name of your plugin is propertysolver-reachability, you should do
+the following:
 - In **pom.xml**, you should replace propertysolver-pctl with propertysolver-reachability;
 - In **MANIFEST.mf** under resource folder, you should change the plugin name and plugin dependencies accordingly;
 - In **.project**, you should change project name accordingly.
 
 Once you have done above changes, you are ready to implement your own plugin.
-Now you are going to implement your first model checker which can only handles formula P=? [F p] over DTMCS. Every new probabilistic model checker is required to implement the **PropertySolver** interface.
+Suppose you are going to implement a model checker which only handles formula P=? [F p] over DTMCs. Every new probabilistic model checker is required to implement the **PropertySolver** interface.
 
 ```java
 public final class PropertySolverExplicitReachability implements PropertySolver {
