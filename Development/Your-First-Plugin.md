@@ -9,7 +9,7 @@ the following:
 - In **.project**, you should change project name accordingly.
 
 Once you have done above changes, you are ready to implement your own plugin.
-Suppose you are going to implement a model checker which only handles formula P=? [F p] over DTMCs. Every new probabilistic model checker is required to implement the **PropertySolver** interface.
+Suppose you are going to implement a model checker which only handles formula P=? [F p] over DTMCs. Note that every probabilistic model checker is required to implement the **PropertySolver** interface.
 
 ```java
 public final class PropertySolverExplicitReachability implements PropertySolver {
