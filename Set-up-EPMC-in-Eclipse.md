@@ -8,7 +8,7 @@ This tutorial has been tested on the following distributions:
 - [SPOT](https://spot.lrde.epita.fr) (check whether ltl2tgba and autfilt work correctly after installation)
 
 ## Set up ePMC in Eclipse
-Note that you should not put ePMC directly into the workspace directory of the eclipse. 
+Note that please do not put ePMC directly into the workspace directory of the Eclipse otherwise Eclipse may not be able to find the epmc project. 
 1. Import ePMC -> General -> Existing Projects to Workspace
 2. Check Option Seach nested projects -> Uncheck epmc (path/to/ePMC/main)
 
