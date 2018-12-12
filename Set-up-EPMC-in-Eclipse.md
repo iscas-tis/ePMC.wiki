@@ -59,11 +59,13 @@ path/to/dice.pctl
 prism
 --property-input-type
 prism
---plugin 
+--plugin
 path/to/ePMC/plugins/util/target/classes,
 path/to/ePMC/plugins/value-basic/target/classes,
 path/to/ePMC/plugins/dd/target/classes,
 path/to/ePMC/plugins/expression-basic/target/classes,
+path/to/ePMC/plugins/dd-cudd/target/classes,
+path/to/ePMC/plugins/dd-cudd-mtbdd/target/classes,
 path/to/ePMC/plugins/command-check/target/classes,
 path/to/ePMC/plugins/graph/target/classes,
 path/to/ePMC/plugins/automata/target/classes,
@@ -72,11 +74,13 @@ path/to/ePMC/plugins/command-expression2automaton/target/classes,
 path/to/ePMC/plugins/graphsolver/target/classes,
 path/to/ePMC/plugins/graphsolver-iterative/target/classes,
 path/to/ePMC/plugins/jani-model/target/classes,
+path/to/ePMC/plugins/jani-interaction/target/classes,
 path/to/ePMC/plugins/prism-format/target/classes,
 path/to/ePMC/plugins/propertysolver-propositional/target/classes,
 path/to/ePMC/plugins/propertysolver-operator/target/classes,
 path/to/ePMC/plugins/propertysolver-pctl/target/classes,
-path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes,
+path/to/ePMC/plugins/propertysolver-reward/target/classes,
+path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes
 ```
 
 Note that you may get some error message during iteration phase, you have to build
