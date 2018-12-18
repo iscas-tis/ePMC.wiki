@@ -20,16 +20,37 @@ Then select epmc project:
  in "epmc/lib"
 
 5. Run configurations -> classpath > user entries > advanced options > add folders >
-choose "epmc/main/target/classes"
+choose "epmc/main/target/classes" and then 
 Now if you run ePMC with main class "epmc.main.EPMC", you should get following output:
 ```
 Type "<epmc> help" for usage description
 ```
-
 In the following tutorial, the epmc project is used as the main project.
 ## Print help message in Eclipse
 1. Run configurations -> duplicate "EPMC" to be Java application "EPMC-help" -> set main class as "epmc.main.EPMC"
-2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" to Arguments
+2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" and the its dependent plugins to Arguments as follows.
+```
+help --plugin path/to/ePMC/plugins/command-help/target/classes
+--plugin
+path/to/ePMC/plugins/util/target/classes,
+path/to/ePMC/plugins/value-basic/target/classes,
+path/to/ePMC/plugins/dd/target/classes,
+path/to/ePMC/plugins/expression-basic/target/classes,
+path/to/ePMC/plugins/dd-cudd/target/classes,
+path/to/ePMC/plugins/dd-cudd-mtbdd/target/classes,
+path/to/ePMC/plugins/command-check/target/classes,
+path/to/ePMC/plugins/graph/target/classes,
+path/to/ePMC/plugins/automata/target/classes,
+path/to/ePMC/plugins/algorithm/target/classes,
+path/to/ePMC/plugins/command-expression2automaton/target/classes,
+path/to/ePMC/plugins/graphsolver/target/classes,
+path/to/ePMC/plugins/graphsolver-iterative/target/classes,
+path/to/ePMC/plugins/jani-model/target/classes,
+path/to/ePMC/plugins/jani-interaction/target/classes,
+path/to/ePMC/plugins/prism-format/target/classes,
+
+```
+
 
 You will see the following output after pressing the run button.
 ```
