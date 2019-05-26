@@ -12,42 +12,48 @@ Note that please do not put ePMC directly into the workspace directory of the Ec
 1. Import ePMC -> General -> Existing Projects to Workspace
 2. Check Option Seach nested projects -> Uncheck epmc (path/to/ePMC/main)
 
-Then select epmc project:
+Then select epmc project and choose to run it as Java application, then select "EPMC - epmc.main" as main class. 
+The created configuration needs to be configured, as follows: choose "Run configurations..." from the menu, choose the newly created EPMC configuration, and fix the following settings:
 
-3. Run configurations -> Arguments -> working directory -> workspace -> choose
- "epmc/main/target/classes"
-4. Run configurations -> classpath -> user entries -> add jars -> choose all jar files
- in "epmc/lib"
+3. Arguments tab -> working directory -> workspace -> choose "epmc/main/target/classes"
+4. Dependencies tab -> Classpath entries -> add jars -> choose all jar files in "epmc/lib"
+5. Dependencies tab -> Classpath entries -> advanced -> add folders -> choose "epmc/main/target/classes" and then apply the changes.
 
-5. Run configurations -> classpath > user entries > advanced options > add folders >
-choose "epmc/main/target/classes" and then 
-Now if you run ePMC with main class "epmc.main.EPMC", you should get following output:
-```
-Type "<epmc> help" for usage description
-```
+Now if you run the configuration EPMC, you should get no errors but just an empty output.
+
 In the following tutorial, the epmc project is used as the main project.
 ## Print help message in Eclipse
 1. Run configurations -> duplicate "EPMC" to be Java application "EPMC-help" -> set main class as "epmc.main.EPMC"
-2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" and the corresponding dependent plugins of help plugin to Arguments as follows.
+2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" and the corresponding dependent plugins of help plugin to "Program arguments" as follows.
 ```
-help --plugin path/to/ePMC/plugins/command-help/target/classes,
-path/to/ePMC/plugins/util/target/classes,
+help --plugin path/to/ePMC/plugins/util/target/classes,
 path/to/ePMC/plugins/value-basic/target/classes,
 path/to/ePMC/plugins/dd/target/classes,
 path/to/ePMC/plugins/expression-basic/target/classes,
-path/to/ePMC/plugins/dd-cudd/target/classes,
-path/to/ePMC/plugins/dd-cudd-mtbdd/target/classes,
-path/to/ePMC/plugins/command-check/target/classes,
 path/to/ePMC/plugins/graph/target/classes,
-path/to/ePMC/plugins/automata/target/classes,
 path/to/ePMC/plugins/algorithm/target/classes,
-path/to/ePMC/plugins/command-expression2automaton/target/classes,
 path/to/ePMC/plugins/graphsolver/target/classes,
 path/to/ePMC/plugins/graphsolver-iterative/target/classes,
 path/to/ePMC/plugins/jani-model/target/classes,
 path/to/ePMC/plugins/jani-interaction/target/classes,
+path/to/ePMC/plugins/automata/target/classes,
 path/to/ePMC/plugins/prism-format/target/classes,
-
+path/to/ePMC/plugins/command-help/target/classes,
+path/to/ePMC/plugins/command-check/target/classes,
+path/to/ePMC/plugins/command-explore/target/classes,
+path/to/ePMC/plugins/constraintsolver/target/classes,
+path/to/ePMC/plugins/constraintsolver-lp-solve/target/classes,
+path/to/ePMC/plugins/propertysolver-propositional/target/classes,
+path/to/ePMC/plugins/propertysolver-operator/target/classes,
+path/to/ePMC/plugins/propertysolver-reward/target/classes,
+path/to/ePMC/plugins/propertysolver-filter/target/classes,
+path/to/ePMC/plugins/propertysolver-pctl/target/classes,
+path/to/ePMC/plugins/propertysolver-multiobjective/target/classes,
+path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes,
+path/to/ePMC/plugins/dd-cudd/target/classes,
+path/to/ePMC/plugins/dd-cudd-mtbdd/target/classes,
+path/to/ePMC/plugins/automaton-determinisation/target/classes,
+path/to/ePMC/plugins/graphsolver-lp/target/classes
 ```
 
 
@@ -85,23 +91,30 @@ path/to/ePMC/plugins/util/target/classes,
 path/to/ePMC/plugins/value-basic/target/classes,
 path/to/ePMC/plugins/dd/target/classes,
 path/to/ePMC/plugins/expression-basic/target/classes,
-path/to/ePMC/plugins/dd-cudd/target/classes,
-path/to/ePMC/plugins/dd-cudd-mtbdd/target/classes,
-path/to/ePMC/plugins/command-check/target/classes,
 path/to/ePMC/plugins/graph/target/classes,
-path/to/ePMC/plugins/automata/target/classes,
 path/to/ePMC/plugins/algorithm/target/classes,
-path/to/ePMC/plugins/command-expression2automaton/target/classes,
 path/to/ePMC/plugins/graphsolver/target/classes,
 path/to/ePMC/plugins/graphsolver-iterative/target/classes,
 path/to/ePMC/plugins/jani-model/target/classes,
 path/to/ePMC/plugins/jani-interaction/target/classes,
+path/to/ePMC/plugins/automata/target/classes,
 path/to/ePMC/plugins/prism-format/target/classes,
+path/to/ePMC/plugins/command-help/target/classes,
+path/to/ePMC/plugins/command-check/target/classes,
+path/to/ePMC/plugins/command-explore/target/classes,
+path/to/ePMC/plugins/constraintsolver/target/classes,
+path/to/ePMC/plugins/constraintsolver-lp-solve/target/classes,
 path/to/ePMC/plugins/propertysolver-propositional/target/classes,
 path/to/ePMC/plugins/propertysolver-operator/target/classes,
-path/to/ePMC/plugins/propertysolver-pctl/target/classes,
 path/to/ePMC/plugins/propertysolver-reward/target/classes,
-path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes
+path/to/ePMC/plugins/propertysolver-filter/target/classes,
+path/to/ePMC/plugins/propertysolver-pctl/target/classes,
+path/to/ePMC/plugins/propertysolver-multiobjective/target/classes,
+path/to/ePMC/plugins/propertysolver-ltl-lazy/target/classes,
+path/to/ePMC/plugins/dd-cudd/target/classes,
+path/to/ePMC/plugins/dd-cudd-mtbdd/target/classes,
+path/to/ePMC/plugins/automaton-determinisation/target/classes,
+path/to/ePMC/plugins/graphsolver-lp/target/classes
 ```
 
 Note that you may get some error message during iteration phase, you have to build
