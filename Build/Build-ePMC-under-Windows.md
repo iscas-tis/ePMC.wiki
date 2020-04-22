@@ -13,9 +13,9 @@ You can either download our packaged source code from Github, or clone the repo 
 
 ### Java Developers' Kit
 
-You can download an Oracle JDK from there [official website](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Note that the version should not be older than 1.8 as we're using quite a few new language features.
+You can download an Oracle JDK from the [official website](https://www.oracle.com/java/technologies/javase-downloads.html). Note that the version should not be older than 13 as we're using quite a few new language features.
 
-Remember, after the installation you have to manually set environment variable `JAVA_HOME` to the location where JDK is installed. Otherwise `mvn` will not work properly. For example, I installed my JDK at `\C:\Program Files\Java\jdk1.8.0_111`, and I should also add this directory to the environment variable `JAVA_HOME`.
+Please follow the [installation instruction](https://docs.oracle.com/en/java/javase/14/install/installation-jdk-microsoft-windows-platforms.html) to setup correctly the JAVA environment
 
 ### Maven
 
@@ -64,21 +64,21 @@ Here we use <epmc> to denote the path where you put our source code.
 ## Build the Plugins
 
 - Switch to the folder `<epmc>/plugins`
-- Type `sh build.sh` and the build process will start. Somehow I found that the build process on windows is a lit bit slow, so you may have to wait for a few minutes.
+- Type `sh build.sh` and the build process will start. Somehow I found that the build process on windows is a bit slow, so you may have to wait for a few minutes.
 
 ## Package an ALL-IN-ONE jar file
 
-Before packaging, let's make sure the command `jar` works on your system. If `jar` is not found under cmd environment, you have to manually put your JDK binaries path to the environment variable `PATH`. In my case, it is `C:\Program Files\Java\jdk1.8.0_111\bin`.
+Before packaging, let's make sure the command `jar` works on your system. If `jar` is not found under cmd environment, you have to manually put your JDK binaries path to the environment variable `PATH`. In my case, it is `C:\Program Files\Java\jdk-14.0.1\bin`.
 
-Now let's jump to `<epmc>/distributions'. There's several pre-defined distribution. In each distribution folder, you'll find a `build.sh`, describing which plugins are included in this distribution. A detailed list of distributions can be found [here]().
+Now let's jump to `<epmc>/distributions'. There's several pre-defined distribution. In each distribution folder, you'll find a `build.sh`, describing which plugins are included in this distribution. A detailed list of distributions can be found [here](https://github.com/ISCAS-PMC/ePMC/tree/master/distributions).
 
 Here we just show how to package the most commonly-used one, named `standard`:
 
     cd standard
     sh build.sh
-    java -jar iscasmc-standard.jar help
+    java -jar epmc-standard.jar help
 
-Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial]() to learn how to use this model checker :)
+Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial](./Getting-Started) to learn how to use this model checker :)
 
 ## Alternative Solutions
 
@@ -93,4 +93,4 @@ If you're using Windows 10 with the anniversary update. You can simply open cmd 
 
    bash
 
-Then install ubuntu following the instructions. After that, please follow our build guide for [debian-based linux]().
+Then install ubuntu following the instructions. After that, please follow our build guide for [debian-based linux](./Build-ePMC-under-Debian-based-Linux-Distributions).
