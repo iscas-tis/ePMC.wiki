@@ -17,9 +17,9 @@ Please follow the instructions at [homebrew](http://brew.sh) to install.
 
 Currently the project is still stored in a subversion repo. This should be rewrite when it's moved to GitHub or bitbucket.
 
-### Java Developers' Kit
+### Java Developers' Kit (13+)
 
-You can download an Oracle JDK from there [official website](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Note that the version should not be older than 1.8 as we're using quite a few new language features.
+You can download an Oracle JDK from there [official website](https://www.oracle.com/java/technologies/javase-downloads.html). Note that the version should not be older than 13 as we're using quite a few new language features.
 
 ### Maven
 
@@ -36,7 +36,7 @@ Open the terminal app and type
     git clone https://github.com/ePMC-team/ePMC <epmc>
 
 In the following part, we'll use <epmc> to denote the path where you put our source code.
-**Path with whitespaces, e.g. `/home/user/local proj/epmc`, leads to compile error of C codes (embedded in some plugins). So never put epic under such paths.**
+**Path with whitespaces, e.g. `/home/user/local proj/epmc`, leads to compile error of C codes (embedded in some plugins). So never put epmc under such paths.**
 
 ## Build the Core
 
@@ -46,16 +46,16 @@ In the following part, we'll use <epmc> to denote the path where you put our sou
 ## Build the Plugins
 
 - Switch to the folder `<epmc>/plugins`
-- Type `./build.sh` and the build process will start. Somehow I found that the build process on windows is a lit bit slow, so you may have to wait for a few minutes.
+- Type `./build.sh` and the build process will start. Somehow I found that the build process can be a bit slow, so you may have to wait for a few minutes.
 
 ## Package an ALL-IN-ONE jar file
 
-Now let's jump to `<epmc>/distributions'. There's several pre-defined distribution. In each distribution folder, you'll find a `build.sh`, describing which plugins are included in this distribution. A detailed list of distributions can be found [here]().
+Now let's jump to `<epmc>/distributions'. There's several pre-defined distribution. In each distribution folder, you'll find a `build.sh`, describing which plugins are included in this distribution. A detailed list of distributions can be found [here](https://github.com/ISCAS-PMC/ePMC/tree/master/distributions).
 
 Here we just show how to package the most commonly-used one, named `standard`:
 
     cd standard
     ./build.sh
-    java -jar iscasmc-standard.jar help
+    java -jar epmc-standard.jar help
 
-Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial]() to learn how to use this model checker :)
+Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial](./Getting-Started) to learn how to use this model checker :)
