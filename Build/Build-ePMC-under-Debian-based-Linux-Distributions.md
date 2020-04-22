@@ -19,32 +19,32 @@ to install `git`.
 
 ## Installing Dependencies
 
-### Java Development Kit (JDK 8.0+)
+### Java Development Kit (JDK 13.0+)
 
-As some of our plugins depend on some features that openjdk doesn't support, we strongly suggest you to choose **Oracle JDK** instead. And the version should not be earlier than 8.0.
+As some of our plugins depend on some features that openjdk doesn't support, we strongly suggest you to choose **Oracle JDK** instead. And the version should not be earlier than 13.0.
 
-First, you should download JDK (8.0+) for linux from [the offcial web site](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). And extract it:
+First, you should download JDK (13.0+) for linux from [the offcial web site](https://www.oracle.com/java/technologies/javase-downloads.html). And extract it:
 
-    tar -xvf jdk-8u111-linux-x64.tar.gz
-    sudo mv jdk1.8.0_111 /usr/lib/jvm/oracle-jdk8
+    tar -xvf jdk-14.0.1_linux-x64_bin.tar.gz
+    sudo mv jdk-14.0.1 /usr/lib/jvm/oracle-jdk
 
 You need to set this jdk as the default one, by
 
-    sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/oracle-jdk8/bin/java 1
+    sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/oracle-jdk/bin/java 1
     sudo update-alternatives --config java
-    sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/oracle-jdk8/bin/javac 1
+    sudo update-alternatives --install /usr/bin/javac javac /usr/lib/jvm/oracle-jdk/bin/javac 1
     sudo update-alternatives --config javac
-    sudo update-alternatives --install /usr/bin/jar jar /usr/lib/jvm/oracle-jdk8/bin/jar 1
+    sudo update-alternatives --install /usr/bin/jar jar /usr/lib/jvm/oracle-jdk/bin/jar 1
     sudo update-alternatives --config jar
 
 and choose oracle jdk in the list. `update-alternatives` is **strongly** recommended to set Oracle JDK as the default provider of `java`. Because in some cases where users simply create a soft link of `java` to `/usr/bin`, `apt-get` doesn't know that java is already installed. And as a result, OpenJDK is wrongly installed and you may find errors when running ePMC.
 
 Besides, you still have to set up the environment variables manually in `.bashrc`.
 
-    export JAVA_HOME=/usr/lib/jvm/oracle-jdk8
+    export JAVA_HOME=/usr/lib/jvm/oracle-jdk
     export PATH=$JAVA_HOME/bin:$PATH
 
-This modification will be applied after reboot. But you can use `source .bashrc` to make it work immediately.
+You can use `source .bashrc` to set the variables in the current shell; you can also close the current shell and open a new one.
 
 ### Maven
 
@@ -55,7 +55,7 @@ We can simply use apt to install maven:
     sudo apt-get install maven
 
 ## Build ePMC distributions
-We have several pre-defined distributions in ePMC. Refer to [distributions]() to check the difference between them.
+We have several pre-defined distributions in ePMC. Refer to [distributions](https://github.com/ISCAS-PMC/ePMC/tree/master/distributions) to check the difference between them.
 
     ./build.sh <distribution-identifier>
 
@@ -63,4 +63,4 @@ If you are new to our tool, you may want to build the standard distribution simp
 
     ./build.sh
 
-Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial]() to learn how to use this model checker :)
+Well done! Now you'll find a long list of supported commands and options. You can follow our [tutorial](Getting-Started) to learn how to use this model checker :)
