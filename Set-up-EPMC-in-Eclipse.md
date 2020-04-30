@@ -2,8 +2,8 @@ This tutorial has been tested on the following distributions:
 - Ubuntu 16.04 LTS, 64-bits
 ## Prerequisites
 
-- Java Development Kit (currently only JDK 8.0 works)
-- [Eclipse Oxygen](https://eclipse.org/oxygen/)
+- Java Development Kit (currently only JDK 13.0+ works)
+- [Eclipse IDE](https://eclipse.org/)
 - Javacc plugin in Eclipse
 - [SPOT](https://spot.lrde.epita.fr) (check whether ltl2tgba and autfilt work correctly after installation)
 
