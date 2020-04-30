@@ -23,7 +23,7 @@ to install `git`.
 
 As some of our plugins depend on some features that openjdk doesn't support, we strongly suggest you to choose **Oracle JDK** instead. And the version should not be earlier than 13.0.
 
-First, you should download JDK (13.0+) for linux from [the offcial web site](https://www.oracle.com/java/technologies/javase-downloads.html). And extract it:
+First, you should download JDK (13.0+) for linux from [the official web site](https://www.oracle.com/java/technologies/javase-downloads.html). And extract it:
 
     tar -xvf jdk-14.0.1_linux-x64_bin.tar.gz
     sudo mv jdk-14.0.1 /usr/lib/jvm/oracle-jdk
