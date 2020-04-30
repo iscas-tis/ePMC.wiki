@@ -15,7 +15,7 @@ You can either download our packaged source code from Github, or clone the repo 
 
 You can download an Oracle JDK from the [official website](https://www.oracle.com/java/technologies/javase-downloads.html). Note that the version should not be older than 13 as we're using quite a few new language features.
 
-Please follow the [installation instruction](https://docs.oracle.com/en/java/javase/14/install/installation-jdk-microsoft-windows-platforms.html) to setup correctly the JAVA environment
+Please follow the [installation instructions](https://docs.oracle.com/en/java/javase/14/install/installation-jdk-microsoft-windows-platforms.html) to setup correctly the JAVA environment
 
 ### Maven
 
