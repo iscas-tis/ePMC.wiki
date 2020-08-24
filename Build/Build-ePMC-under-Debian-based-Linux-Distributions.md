@@ -9,7 +9,7 @@ This tutorial has been tested on the following distributions:
 
 You can either download the packaged source code (.zip) from the GitHub website, or simply clone the repository to local file system by
 
-    git clone https://github.com/ePMC-team/ePMC
+    git clone https://github.com/ISCAS-PMC/ePMC.git
 
 **NOTE**: `git` is preinstalled in most popular Linux distribution. Otherwise, you need to install it manually. For example, in Debian-based distributions, use
 
@@ -25,8 +25,9 @@ As some of our plugins depend on some features that openjdk doesn't support, we 
 
 First, you should download JDK (13.0+) for linux from [the official web site](https://www.oracle.com/java/technologies/javase-downloads.html). And extract it:
 
-    tar -xvf jdk-14.0.1_linux-x64_bin.tar.gz
-    sudo mv jdk-14.0.1 /usr/lib/jvm/oracle-jdk
+    tar -xvf jdk-14.0.2_linux-x64_bin.tar.gz
+    sudo mkdir -p /usr/lib/jvm/
+    sudo mv jdk-14.0.2 /usr/lib/jvm/oracle-jdk
 
 You need to set this jdk as the default one, by
 
@@ -56,9 +57,11 @@ We can simply use apt to install maven:
 
 ## Build ePMC distributions
 We have several pre-defined distributions in ePMC. Refer to [distributions](https://github.com/ISCAS-PMC/ePMC/tree/master/distributions) to check the difference between them.
+After entering the main directory of ePMC, run
 
     ./build.sh <distribution-identifier>
 
+to build the desired distribution with all the required dependencies.
 If you are new to our tool, you may want to build the standard distribution simply by
 
     ./build.sh
