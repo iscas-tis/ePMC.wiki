@@ -29,7 +29,7 @@ First, you should download JDK (13.0+) for linux from [the official web site](ht
     sudo mkdir -p /usr/lib/jvm/
     sudo mv jdk-14.0.2 /usr/lib/jvm/oracle-jdk
 
-If `/usr/lib/jvm/oracle-jdk` already exists in your system, then before executing `sudo mv jdk-14.0.2 /usr/lib/jvm/oracle-jdk` you should rename/remove the existing directory `/usr/lib/jvm/oracle-jdk`.
+Note that if `/usr/lib/jvm/oracle-jdk` already exists in your system, then before executing `sudo mv jdk-14.0.2 /usr/lib/jvm/oracle-jdk` you should rename/remove the existing directory `/usr/lib/jvm/oracle-jdk`.
 Then you need to set this jdk as the default one, by
 
     sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/oracle-jdk/bin/java 1
