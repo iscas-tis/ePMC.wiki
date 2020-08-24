@@ -58,7 +58,7 @@ We can simply use apt to install maven:
 
 ## Build ePMC distributions
 We have several pre-defined distributions in ePMC. Refer to [distributions](https://github.com/ISCAS-PMC/ePMC/tree/master/distributions) to check the difference between them.
-After entering the main directory of ePMC, run
+After entering the main directory of ePMC, e.g., by `cd ~/ePMC` if you cloned the repository in your home directory, run
 
     ./build.sh <distribution-identifier>
 
