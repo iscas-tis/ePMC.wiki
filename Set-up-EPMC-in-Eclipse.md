@@ -24,7 +24,7 @@ Now if you run the configuration EPMC, you should get no errors but just an empt
 In the following tutorial, the epmc project is used as the main project.
 ## Print help message in Eclipse
 1. Run configurations -> duplicate "EPMC" to be Java application "EPMC-help" -> set main class as "epmc.main.EPMC"
-2. Run configurations -> Java application EPMC-help -> add "help --plugin path/to/ePMC/plugins/command-help/target/classes" and the corresponding dependent plugins of help plugin to "Program arguments" as follows.
+2. Run configurations -> Java application EPMC-help -> add the following content in "Program arguments" and run:
 ```
 help --plugin path/to/ePMC/plugins/util/target/classes,
 path/to/ePMC/plugins/value-basic/target/classes,
